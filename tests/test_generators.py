@@ -36,7 +36,9 @@ def test_bedrock_generator_sends_grounded_prompt_without_pii():
 def test_refusal_never_calls_the_model():
     fake = FakeBedrock()
     r = Retriever.from_folder(ROOT / "docs" / "sample")
-    result = answer("Who won the basketball game last night?", r, generator=bedrock_generator("m", client=fake))
+    result = answer(
+        "Who won the basketball game last night?", r, generator=bedrock_generator("m", client=fake)
+    )
     assert result["refused"] and fake.calls == []
 
 

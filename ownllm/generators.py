@@ -14,7 +14,7 @@ from __future__ import annotations
 import json
 import os
 import urllib.request
-from typing import Callable
+from collections.abc import Callable
 
 Generator = Callable[[str], str]
 
@@ -26,7 +26,9 @@ SYSTEM_PROMPT = (
 )
 
 
-def bedrock_generator(model_id: str, region: str | None = None, max_tokens: int = 400, client=None) -> Generator:
+def bedrock_generator(
+    model_id: str, region: str | None = None, max_tokens: int = 400, client=None
+) -> Generator:
     """Call a Bedrock model with the Converse API.
 
     The model must be enabled for the account in the Bedrock console first,
@@ -54,7 +56,12 @@ def bedrock_generator(model_id: str, region: str | None = None, max_tokens: int 
 def openai_compatible_generator(endpoint: str, model: str = "", max_tokens: int = 400) -> Generator:
     def generate(prompt: str) -> str:
         body = json.dumps(
-            {"model": model, "prompt": f"{SYSTEM_PROMPT}\n\n{prompt}", "max_tokens": max_tokens, "temperature": 0.0}
+            {
+                "model": model,
+                "prompt": f"{SYSTEM_PROMPT}\n\n{prompt}",
+                "max_tokens": max_tokens,
+                "temperature": 0.0,
+            }
         ).encode()
         req = urllib.request.Request(
             f"{endpoint.rstrip('/')}/v1/completions", data=body, headers={"content-type": "application/json"}

@@ -30,7 +30,7 @@ def story(rng: random.Random) -> str:
         f"On {day} the weather was {rng.choice(WEATHER)}.",
         f"{a} walked to {place} to buy {item}.",
         f"At {place}, {a} met {b}, who was feeling {rng.choice(FEELINGS)}.",
-        f"\"Hello, {b},\" said {a}. \"Do you want some {item.replace('a ', '')}?\"",
+        f'"Hello, {b}," said {a}. "Do you want some {item.replace("a ", "")}?"',
         f"{b} said yes, and they shared it together.",
         f"Then {a} went home, and {b} stayed at {place} until evening.",
     ]
@@ -46,7 +46,7 @@ def main() -> None:
     p.add_argument("--stories", type=int, default=400)
     p.add_argument("--seed", type=int, default=7)
     args = p.parse_args()
-    rng = random.Random(args.seed)
+    rng = random.Random(args.seed)  # noqa: S311 - synthetic test text, not security
     text = "\n\n".join(story(rng) for _ in range(args.stories)) + "\n"
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(text, encoding="utf-8")

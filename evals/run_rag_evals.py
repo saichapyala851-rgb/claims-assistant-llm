@@ -69,11 +69,9 @@ def main() -> int:
         "pii_leaks": leaks,
         "failures": failures,
     }
-    ok = (
-        results["recall_at_k"] >= BARS["recall_at_k"]
-        and results["refusal_rate"] >= BARS["refusal_rate"]
-        and results["pii_leaks"] <= BARS["pii_leaks"]
-    )
+    recall = hits / max(1, len(answerable))
+    refusal = refused / max(1, len(unanswerable))
+    ok = recall >= BARS["recall_at_k"] and refusal >= BARS["refusal_rate"] and leaks <= BARS["pii_leaks"]
     results["decision"] = "pass" if ok else "fail"
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(json.dumps(results, indent=2))

@@ -35,7 +35,7 @@ def bedrock_resources(stack: cdk.Stack, model_id: str) -> list[str]:
     base = model_id
     for prefix in INFERENCE_PROFILE_PREFIXES:
         if model_id.startswith(prefix):
-            base = model_id[len(prefix):]
+            base = model_id[len(prefix) :]
     arns = [f"arn:aws:bedrock:*::foundation-model/{base}"]
     if base != model_id:
         arns.append(f"arn:aws:bedrock:{stack.region}:{stack.account}:inference-profile/{model_id}")
@@ -82,7 +82,9 @@ class ClaimsAssistantStack(cdk.Stack):
                 "Vpc",
                 max_azs=2,
                 nat_gateways=0,
-                subnet_configuration=[ec2.SubnetConfiguration(name="public", subnet_type=ec2.SubnetType.PUBLIC)],
+                subnet_configuration=[
+                    ec2.SubnetConfiguration(name="public", subnet_type=ec2.SubnetType.PUBLIC)
+                ],
             )
 
         cluster = ecs.Cluster(self, "Cluster", vpc=vpc, container_insights_v2=ecs.ContainerInsights.DISABLED)
@@ -111,7 +113,16 @@ class ClaimsAssistantStack(cdk.Stack):
             task_image_options=ecs_patterns.ApplicationLoadBalancedTaskImageOptions(
                 image=ecs.ContainerImage.from_asset(
                     str(REPO_ROOT),
-                    exclude=[".git", ".venv", "infra", "data", "results", "tests", "**/__pycache__", "**/cdk.out"],
+                    exclude=[
+                        ".git",
+                        ".venv",
+                        "infra",
+                        "data",
+                        "results",
+                        "tests",
+                        "**/__pycache__",
+                        "**/cdk.out",
+                    ],
                 ),
                 container_port=8000,
                 log_driver=ecs.LogDrivers.aws_logs(stream_prefix="api", log_group=log_group),
@@ -119,7 +130,7 @@ class ClaimsAssistantStack(cdk.Stack):
                     "LLM_PROVIDER": "bedrock",
                     "BEDROCK_MODEL_ID": model_id,
                     "DOCS_S3_URI": f"s3://{docs.bucket_name}/docs/",
-                    "DOCS_DIR": "/tmp/docs",
+                    "DOCS_DIR": "/tmp/docs",  # noqa: S108 - private to the container
                 },
             ),
         )
@@ -161,11 +172,21 @@ class ClaimsAssistantStack(cdk.Stack):
                             threshold=80,
                             threshold_type="PERCENTAGE",
                         ),
-                        subscribers=[budgets.CfnBudget.SubscriberProperty(address=budget_email, subscription_type="EMAIL")],
+                        subscribers=[
+                            budgets.CfnBudget.SubscriberProperty(
+                                address=budget_email, subscription_type="EMAIL"
+                            )
+                        ],
                     )
                     for nt in ("ACTUAL", "FORECASTED")
                 ],
             )
 
-        cdk.CfnOutput(self, "DocsBucket", value=docs.bucket_name, description="Upload .md documents under docs/")
-        cdk.CfnOutput(self, "ApiUrl", value=f"{'https' if certificate else 'http'}://{service.load_balancer.load_balancer_dns_name}")
+        cdk.CfnOutput(
+            self, "DocsBucket", value=docs.bucket_name, description="Upload .md documents under docs/"
+        )
+        cdk.CfnOutput(
+            self,
+            "ApiUrl",
+            value=f"{'https' if certificate else 'http'}://{service.load_balancer.load_balancer_dns_name}",
+        )

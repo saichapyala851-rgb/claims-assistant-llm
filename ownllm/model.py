@@ -34,7 +34,7 @@ class GPTConfig:
 
     # GPT-2 small sized target for the real run (about 124M parameters)
     @classmethod
-    def gpt2_small(cls, vocab_size: int = 32768) -> "GPTConfig":
+    def gpt2_small(cls, vocab_size: int = 32768) -> GPTConfig:
         return cls(vocab_size=vocab_size, block_size=1024, n_layer=12, n_head=12, n_embd=768)
 
 
@@ -131,6 +131,9 @@ class Block(nn.Module):
 
 
 class GPT(nn.Module):
+    rope_cos: torch.Tensor
+    rope_sin: torch.Tensor
+
     def __init__(self, cfg: GPTConfig) -> None:
         super().__init__()
         self.cfg = cfg
@@ -191,7 +194,7 @@ class GPT(nn.Module):
         self.eval()
         # Leave room in the context window for the new tokens.
         idx = idx[:, -max(1, self.cfg.block_size - max_new_tokens) :]
-        caches = [dict() for _ in self.blocks] if use_cache else None
+        caches: list[dict] | None = [{} for _ in self.blocks] if use_cache else None
         pos = 0
         step_input = idx
         for _ in range(max_new_tokens):

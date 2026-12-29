@@ -136,8 +136,12 @@ def ask(req: AskRequest):
     generator = state.get("generator")
     result = answer(req.question, retriever, generator=generator)
     # Only the redacted question goes to the log.
-    log.info("ask q=%r refused=%s sources=%s", redact_pii(req.question), result["refused"],
-             [c["source"] for c in result["citations"]])
+    log.info(
+        "ask q=%r refused=%s sources=%s",
+        redact_pii(req.question),
+        result["refused"],
+        [c["source"] for c in result["citations"]],
+    )
     return AskResponse(answer=result["answer"], citations=result["citations"], refused=result["refused"])
 
 
@@ -158,7 +162,7 @@ def generate(req: GenerateRequest):
     prompt_ids = tok.encode(req.prompt)
     if not prompt_ids:
         raise HTTPException(status_code=400, detail="prompt encodes to zero tokens")
-    prompt_ids = prompt_ids[-(block - max_new):]  # keep the end of a long prompt
+    prompt_ids = prompt_ids[-(block - max_new) :]  # keep the end of a long prompt
     gen = torch.Generator().manual_seed(req.seed) if req.seed is not None else None
     t0 = time.perf_counter()
     out = model.generate(

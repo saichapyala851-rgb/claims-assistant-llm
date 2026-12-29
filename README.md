@@ -44,6 +44,8 @@ curl -s localhost:8000/v1/ask -H 'content-type: application/json' \
   -d '{"question": "How much is the deductible for a warranty repair?"}'
 ```
 
+Coding standards and the lint commands are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Docker
 
 ```bash

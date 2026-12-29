@@ -12,7 +12,6 @@ Optional:
 """
 
 import aws_cdk as cdk
-
 from claims_infra.stack import ClaimsAssistantStack
 
 app = cdk.App()

@@ -19,8 +19,50 @@ from pathlib import Path
 
 WORD = re.compile(r"[a-z0-9]+")
 STOPWORDS = set(
-    "a an the and or of to in on for is are was were be by with my me i do does can what how when "
-    "it this that if at as from your you our we not any will would should".split()
+    [
+        "a",
+        "an",
+        "the",
+        "and",
+        "or",
+        "of",
+        "to",
+        "in",
+        "on",
+        "for",
+        "is",
+        "are",
+        "was",
+        "were",
+        "be",
+        "by",
+        "with",
+        "my",
+        "me",
+        "i",
+        "do",
+        "does",
+        "can",
+        "what",
+        "how",
+        "when",
+        "it",
+        "this",
+        "that",
+        "if",
+        "at",
+        "as",
+        "from",
+        "your",
+        "you",
+        "our",
+        "we",
+        "not",
+        "any",
+        "will",
+        "would",
+        "should",
+    ]
 )
 
 # Patterns for personal data we never want in logs. Deliberately broad:
@@ -101,7 +143,7 @@ class Retriever:
         self.idf = {t: math.log(1 + (n - f + 0.5) / (f + 0.5)) for t, f in df.items()}
 
     @classmethod
-    def from_folder(cls, folder: str | Path) -> "Retriever":
+    def from_folder(cls, folder: str | Path) -> Retriever:
         chunks: list[Chunk] = []
         for path in sorted(Path(folder).glob("*.md")):
             chunks.extend(chunk_document(path.stem, path.read_text(encoding="utf-8")))
@@ -129,7 +171,9 @@ class Retriever:
                 if t not in tf:
                     continue
                 f = tf[t]
-                norm = f * (self.k1 + 1) / (f + self.k1 * (1 - self.b + self.b * len(c.tokens) / self.avg_len))
+                norm = (
+                    f * (self.k1 + 1) / (f + self.k1 * (1 - self.b + self.b * len(c.tokens) / self.avg_len))
+                )
                 score += self.idf.get(t, 0.0) * norm
             if score > 0:
                 scored.append((c, score))
@@ -137,10 +181,7 @@ class Retriever:
         return scored[:k]
 
 
-REFUSAL = (
-    "I can't answer that from the documents I have. "
-    "Please check with a claims specialist."
-)
+REFUSAL = "I can't answer that from the documents I have. Please check with a claims specialist."
 DISCLAIMER = "This explains the documents; it is not a claim decision."
 
 
@@ -176,7 +217,13 @@ def answer(
     coverage = retriever.coverage(query)
     if not hits or hits[0][1] < min_score or coverage < min_coverage:
         top = round(hits[0][1], 2) if hits else 0.0
-        return {"answer": REFUSAL, "citations": [], "refused": True, "top_score": top, "coverage": round(coverage, 2)}
+        return {
+            "answer": REFUSAL,
+            "citations": [],
+            "refused": True,
+            "top_score": top,
+            "coverage": round(coverage, 2),
+        }
     passages = [c for c, _ in hits]
     if generator is not None:
         text = generator(build_prompt(redact_pii(question), passages))
@@ -184,7 +231,9 @@ def answer(
         text = f"{passages[0].text} [1]"
     return {
         "answer": f"{text}\n\n{DISCLAIMER}",
-        "citations": [{"n": i + 1, "source": c.citation, "score": round(s, 2)} for i, (c, s) in enumerate(hits)],
+        "citations": [
+            {"n": i + 1, "source": c.citation, "score": round(s, 2)} for i, (c, s) in enumerate(hits)
+        ],
         "refused": False,
         "top_score": round(hits[0][1], 2),
         "coverage": round(coverage, 2),

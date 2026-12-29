@@ -58,8 +58,10 @@ def main() -> None:
     tokenizer.train(text, vocab_size=args.vocab_size)
     ids = encode_documents(tokenizer, text)
     train_ids, val_ids = train_val_split(ids)
-    print(f"tokenizer: vocab {tokenizer.vocab_size}, {len(text):,} chars -> {len(ids):,} tokens "
-          f"({len(text) / len(ids):.2f} chars/token) in {time.time() - t0:.1f}s")
+    print(
+        f"tokenizer: vocab {tokenizer.vocab_size}, {len(text):,} chars -> {len(ids):,} tokens "
+        f"({len(text) / len(ids):.2f} chars/token) in {time.time() - t0:.1f}s"
+    )
 
     cfg = GPTConfig(
         vocab_size=tokenizer.vocab_size,
@@ -93,14 +95,22 @@ def main() -> None:
             print(f"step {step:4d} | train loss {loss.item():.3f} | val loss {val:.3f} | lr {lr:.2e}")
 
     val_loss = evaluate_loss(model, val_ids.to(args.device), args.block_size)
-    print(f"done in {time.time() - t0:.1f}s: train loss {first_loss:.3f} -> {loss.item():.3f}, val loss {val_loss:.3f}")
-    save_checkpoint(args.out, model.cpu(), tokenizer, meta={
-        "steps": args.steps,
-        "first_train_loss": first_loss,
-        "final_train_loss": loss.item(),
-        "val_loss": val_loss,
-        "data": str(args.data),
-    })
+    print(
+        f"done in {time.time() - t0:.1f}s: train loss {first_loss:.3f} -> {loss.item():.3f}, "
+        f"val loss {val_loss:.3f}"
+    )
+    save_checkpoint(
+        args.out,
+        model.cpu(),
+        tokenizer,
+        meta={
+            "steps": args.steps,
+            "first_train_loss": first_loss,
+            "final_train_loss": loss.item(),
+            "val_loss": val_loss,
+            "data": str(args.data),
+        },
+    )
     print(f"saved checkpoint to {args.out}")
 
 

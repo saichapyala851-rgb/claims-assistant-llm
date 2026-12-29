@@ -32,7 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ownllm.checkpoint import load_checkpoint  # noqa: E402
 from ownllm.data import encode_documents, evaluate_loss, train_val_split  # noqa: E402
 
-SMOKE_PROMPTS = ["On Monday", "Asha walked to", "\"Hello,", "Then Ben went"]
+SMOKE_PROMPTS = ["On Monday", "Asha walked to", '"Hello,', "Then Ben went"]
 
 
 def eval_val_loss(model, tok, data_path: str) -> dict:

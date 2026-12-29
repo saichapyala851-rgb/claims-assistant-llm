@@ -27,7 +27,11 @@ def test_load_balancer_only_allows_the_given_range():
             assert rule.get("CidrIp") != "0.0.0.0/0"
     t.has_resource_properties(
         "AWS::EC2::SecurityGroup",
-        {"SecurityGroupIngress": Match.array_with([Match.object_like({"CidrIp": "203.0.113.0/24", "FromPort": 80})])},
+        {
+            "SecurityGroupIngress": Match.array_with(
+                [Match.object_like({"CidrIp": "203.0.113.0/24", "FromPort": 80})]
+            )
+        },
     )
 
 
@@ -74,7 +78,9 @@ def test_no_nat_gateway_by_default_and_one_when_asked():
 
 
 def test_https_and_budget_when_configured():
-    t = synth(certificateArn="arn:aws:acm:us-east-1:111111111111:certificate/abc", budgetEmail="ops@example.com")
+    t = synth(
+        certificateArn="arn:aws:acm:us-east-1:111111111111:certificate/abc", budgetEmail="ops@example.com"
+    )
     t.has_resource_properties("AWS::ElasticLoadBalancingV2::Listener", {"Protocol": "HTTPS", "Port": 443})
     t.resource_count_is("AWS::Budgets::Budget", 1)
 
@@ -90,7 +96,11 @@ def test_default_pilot_model_is_qwen3_next():
         {
             "PolicyDocument": {
                 "Statement": Match.array_with(
-                    [Match.object_like({"Resource": "arn:aws:bedrock:*::foundation-model/qwen.qwen3-next-80b-a3b"})]
+                    [
+                        Match.object_like(
+                            {"Resource": "arn:aws:bedrock:*::foundation-model/qwen.qwen3-next-80b-a3b"}
+                        )
+                    ]
                 )
             }
         },

@@ -14,12 +14,11 @@ from __future__ import annotations
 import json
 import re
 from collections import Counter
+from itertools import pairwise
 from pathlib import Path
 
 # Same idea as GPT-2's pre-tokenizer: keep a leading space with the word after it.
-SPLIT_PATTERN = re.compile(
-    r"""'s|'t|'re|'ve|'m|'ll|'d| ?[^\W\d_]+| ?\d+| ?[^\s\w]+|\s+(?!\S)|\s+"""
-)
+SPLIT_PATTERN = re.compile(r"""'s|'t|'re|'ve|'m|'ll|'d| ?[^\W\d_]+| ?\d+| ?[^\s\w]+|\s+(?!\S)|\s+""")
 
 SPECIAL_TOKENS = ["<|endoftext|>"]
 
@@ -61,11 +60,11 @@ class BPETokenizer:
             pair_counts: Counter[tuple[int, int]] = Counter()
             for chunk, ids in words.items():
                 weight = chunk_counts[chunk]
-                for pair in zip(ids, ids[1:]):
+                for pair in pairwise(ids):
                     pair_counts[pair] += weight
             if not pair_counts:
                 break  # nothing left to merge
-            best = max(pair_counts, key=pair_counts.get)
+            best = max(pair_counts, key=lambda p: pair_counts[p])
             new_id = 256 + step
             self.merges[best] = new_id
             self.vocab[new_id] = self.vocab[best[0]] + self.vocab[best[1]]
@@ -94,7 +93,7 @@ class BPETokenizer:
         ids = list(chunk.encode("utf-8"))
         while len(ids) >= 2:
             # Apply the merge that was learned earliest (lowest new id) first.
-            candidates = [p for p in zip(ids, ids[1:]) if p in self.merges]
+            candidates = [p for p in pairwise(ids) if p in self.merges]
             if not candidates:
                 break
             pair = min(candidates, key=lambda p: self.merges[p])
@@ -129,7 +128,7 @@ class BPETokenizer:
         Path(path).write_text(json.dumps(data))
 
     @classmethod
-    def load(cls, path: str | Path) -> "BPETokenizer":
+    def load(cls, path: str | Path) -> BPETokenizer:
         data = json.loads(Path(path).read_text())
         tok = cls()
         for a, b, new_id in data["merges"]:

@@ -1,0 +1,36 @@
+[project]
+name = "claims-assistant-llm"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = ["infra/cdk.out"]
+
+[tool.ruff.lint]
+# E/W pycodestyle, F pyflakes, I import order, B bugbear, UP pyupgrade,
+# SIM simplify, S bandit security checks, N naming, LOG/G logging hygiene
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "S", "N", "LOG", "G"]
+ignore = [
+  "S101",  # assert is fine in tests
+  "E402",  # scripts add the repo root to sys.path before imports
+  "N812",  # `import torch.nn.functional as F` is the PyTorch convention
+  "S310",  # urllib to a configured endpoint is intended
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S", "N"]
+"infra/tests/**" = ["S"]
+"ownllm/model.py" = ["N806"]  # B, T, C are the usual tensor shape names
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.mypy]
+python_version = "3.12"
+files = ["ownllm", "serve", "evals"]
+ignore_missing_imports = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+check_untyped_defs = true

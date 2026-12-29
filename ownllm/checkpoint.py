@@ -11,7 +11,9 @@ from .model import GPT, GPTConfig
 from .tokenizer import BPETokenizer
 
 
-def save_checkpoint(out_dir: str | Path, model: GPT, tokenizer: BPETokenizer, meta: dict | None = None) -> None:
+def save_checkpoint(
+    out_dir: str | Path, model: GPT, tokenizer: BPETokenizer, meta: dict | None = None
+) -> None:
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     torch.save(model.state_dict(), out / "model.pt")
