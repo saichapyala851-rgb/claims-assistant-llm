@@ -1,0 +1,7 @@
+# Training, evals and tests. Install CPU PyTorch locally with:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.4
+numpy>=1.26
+pytest>=8
+httpx>=0.27
+-r requirements-serve.txt

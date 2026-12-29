@@ -1,0 +1,7 @@
+{
+  "steps": 300,
+  "first_train_loss": 6.295844078063965,
+  "final_train_loss": 0.5011846423149109,
+  "val_loss": 0.5085359772910243,
+  "data": "data/tiny.txt"
+}

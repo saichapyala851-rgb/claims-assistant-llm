@@ -1,0 +1,16 @@
+{"q": "Is my transmission covered under the extended warranty?", "source": "extended_warranty > Covered parts"}
+{"q": "Are brake pads covered?", "source": "extended_warranty > Exclusions"}
+{"q": "How much is the deductible for a warranty repair?", "source": "extended_warranty > Deductible"}
+{"q": "Does the repair shop need authorization before starting a warranty repair?", "source": "extended_warranty > Making a warranty claim"}
+{"q": "Can I cancel my warranty plan and get a refund?", "source": "extended_warranty > Transfer and cancellation"}
+{"q": "What documents should I send for my insurance claim?", "source": "insurance_claims > Documents to send"}
+{"q": "How long do I have to report an accident?", "source": "insurance_claims > Reporting an accident"}
+{"q": "What does gap coverage pay if my car is a total loss?", "source": "insurance_claims > Total loss and gap coverage"}
+{"q": "How much does rental reimbursement pay per day?", "source": "insurance_claims > Rental car"}
+{"q": "What are the claim status stages?", "source": "insurance_claims > Claim status"}
+{"q": "How often should I change the oil?", "source": "servicing_schedule > Oil changes"}
+{"q": "When do I replace the spark plugs?", "source": "servicing_schedule > Major services"}
+{"q": "Do I have to service my car at the dealer?", "source": "servicing_schedule > Where to get service"}
+{"q": "What is the weather in Boston tomorrow?", "source": null}
+{"q": "Can you recommend a good pizza place?", "source": null}
+{"q": "Who won the basketball game last night?", "source": null}

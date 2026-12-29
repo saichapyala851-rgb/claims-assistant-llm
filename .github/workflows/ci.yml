@@ -1,0 +1,45 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Scan for secrets
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install CPU PyTorch and dependencies
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Unit and API tests
+        run: python -m pytest -q
+      - name: CPU training smoke test (loss must go down)
+        run: |
+          python scripts/make_tiny_data.py --out data/tiny.txt
+          python scripts/train.py --steps 60 --out /tmp/ckpt
+      - name: Model eval gate
+        run: python evals/run_evals.py --ckpt /tmp/ckpt --out results/ci.json
+      - name: Retrieval, refusal and PII eval gate
+        run: python evals/run_rag_evals.py
+
+  image:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the serving image
+        run: docker build -t own-llm:${{ github.sha }} .
+      # Week 5: log in to Amazon ECR with an OIDC role and push the image here,
+      # then run `cdk deploy` and the CodeDeploy blue/green rollout on main.

@@ -1,0 +1,5 @@
+# Serving image only (torch is installed separately in the Dockerfile, CPU build)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+boto3>=1.34

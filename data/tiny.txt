@@ -1,0 +1,799 @@
+On Monday the weather was warm. Farah walked to the station to buy bread. At the station, Farah met Chen, who was feeling happy. "Hello, Chen," said Farah. "Do you want some bread?" Chen said yes, and they shared it together. Then Farah went home, and Chen stayed at the station until evening. Farah counted 2 birds on the way home, then 3.
+
+On Thursday the weather was windy. Ivan walked to the market to buy apples. At the market, Ivan met Dina, who was feeling happy. "Hello, Dina," said Ivan. "Do you want some apples?" Dina said yes, and they shared it together. Then Ivan went home, and Dina stayed at the market until evening. Ivan counted 8 birds on the way home, then 9.
+
+On Friday the weather was warm. Asha walked to the library to buy bread. At the library, Asha met Ben, who was feeling calm. "Hello, Ben," said Asha. "Do you want some bread?" Ben said yes, and they shared it together. Then Asha went home, and Ben stayed at the library until evening. Asha counted 5 birds on the way home, then 6.
+
+On Wednesday the weather was windy. Asha walked to the school to buy a book. At the school, Asha met Ivan, who was feeling tired. "Hello, Ivan," said Asha. "Do you want some book?" Ivan said yes, and they shared it together. Then Asha went home, and Ivan stayed at the school until evening.
+
+On Monday the weather was warm. Jade walked to the bakery to buy a book. At the bakery, Jade met Eli, who was feeling busy. "Hello, Eli," said Jade. "Do you want some book?" Eli said yes, and they shared it together. Then Jade went home, and Eli stayed at the bakery until evening.
+
+On Friday the weather was sunny. Farah walked to the bakery to buy apples. At the bakery, Farah met Ben, who was feeling busy. "Hello, Ben," said Farah. "Do you want some apples?" Ben said yes, and they shared it together. Then Farah went home, and Ben stayed at the bakery until evening. Farah counted 8 birds on the way home, then 9.
+
+On Wednesday the weather was rainy. Farah walked to the bakery to buy coffee. At the bakery, Farah met Hana, who was feeling tired. "Hello, Hana," said Farah. "Do you want some coffee?" Hana said yes, and they shared it together. Then Farah went home, and Hana stayed at the bakery until evening.
+
+On Friday the weather was windy. Dina walked to the bakery to buy rice. At the bakery, Dina met Ben, who was feeling curious. "Hello, Ben," said Dina. "Do you want some rice?" Ben said yes, and they shared it together. Then Dina went home, and Ben stayed at the bakery until evening.
+
+On Tuesday the weather was rainy. Eli walked to the market to buy flowers. At the market, Eli met Ben, who was feeling tired. "Hello, Ben," said Eli. "Do you want some flowers?" Ben said yes, and they shared it together. Then Eli went home, and Ben stayed at the market until evening.
+
+On Sunday the weather was warm. Gopal walked to the river to buy apples. At the river, Gopal met Asha, who was feeling busy. "Hello, Asha," said Gopal. "Do you want some apples?" Asha said yes, and they shared it together. Then Gopal went home, and Asha stayed at the river until evening.
+
+On Friday the weather was windy. Farah walked to the river to buy a map. At the river, Farah met Jade, who was feeling busy. "Hello, Jade," said Farah. "Do you want some map?" Jade said yes, and they shared it together. Then Farah went home, and Jade stayed at the river until evening.
+
+On Saturday the weather was cloudy. Ben walked to the park to buy coffee. At the park, Ben met Jade, who was feeling happy. "Hello, Jade," said Ben. "Do you want some coffee?" Jade said yes, and they shared it together. Then Ben went home, and Jade stayed at the park until evening. Ben counted 6 birds on the way home, then 7.
+
+On Saturday the weather was rainy. Jade walked to the park to buy flowers. At the park, Jade met Hana, who was feeling happy. "Hello, Hana," said Jade. "Do you want some flowers?" Hana said yes, and they shared it together. Then Jade went home, and Hana stayed at the park until evening.
+
+On Thursday the weather was sunny. Farah walked to the bakery to buy apples. At the bakery, Farah met Chen, who was feeling tired. "Hello, Chen," said Farah. "Do you want some apples?" Chen said yes, and they shared it together. Then Farah went home, and Chen stayed at the bakery until evening.
+
+On Sunday the weather was windy. Chen walked to the station to buy flowers. At the station, Chen met Dina, who was feeling happy. "Hello, Dina," said Chen. "Do you want some flowers?" Dina said yes, and they shared it together. Then Chen went home, and Dina stayed at the station until evening. Chen counted 8 birds on the way home, then 9.
+
+On Sunday the weather was warm. Ivan walked to the library to buy flowers. At the library, Ivan met Eli, who was feeling curious. "Hello, Eli," said Ivan. "Do you want some flowers?" Eli said yes, and they shared it together. Then Ivan went home, and Eli stayed at the library until evening.
+
+On Monday the weather was cold. Farah walked to the library to buy a book. At the library, Farah met Gopal, who was feeling tired. "Hello, Gopal," said Farah. "Do you want some book?" Gopal said yes, and they shared it together. Then Farah went home, and Gopal stayed at the library until evening. Farah counted 5 birds on the way home, then 6.
+
+On Wednesday the weather was rainy. Asha walked to the school to buy a book. At the school, Asha met Hana, who was feeling happy. "Hello, Hana," said Asha. "Do you want some book?" Hana said yes, and they shared it together. Then Asha went home, and Hana stayed at the school until evening. Asha counted 7 birds on the way home, then 8.
+
+On Thursday the weather was cloudy. Jade walked to the library to buy bread. At the library, Jade met Farah, who was feeling busy. "Hello, Farah," said Jade. "Do you want some bread?" Farah said yes, and they shared it together. Then Jade went home, and Farah stayed at the library until evening. Jade counted 8 birds on the way home, then 9.
+
+On Monday the weather was cold. Gopal walked to the station to buy flowers. At the station, Gopal met Ben, who was feeling happy. "Hello, Ben," said Gopal. "Do you want some flowers?" Ben said yes, and they shared it together. Then Gopal went home, and Ben stayed at the station until evening.
+
+On Friday the weather was sunny. Hana walked to the market to buy a map. At the market, Hana met Chen, who was feeling happy. "Hello, Chen," said Hana. "Do you want some map?" Chen said yes, and they shared it together. Then Hana went home, and Chen stayed at the market until evening. Hana counted 4 birds on the way home, then 5.
+
+On Monday the weather was cold. Ivan walked to the park to buy bread. At the park, Ivan met Ben, who was feeling busy. "Hello, Ben," said Ivan. "Do you want some bread?" Ben said yes, and they shared it together. Then Ivan went home, and Ben stayed at the park until evening. Ivan counted 6 birds on the way home, then 7.
+
+On Monday the weather was windy. Farah walked to the station to buy apples. At the station, Farah met Jade, who was feeling calm. "Hello, Jade," said Farah. "Do you want some apples?" Jade said yes, and they shared it together. Then Farah went home, and Jade stayed at the station until evening. Farah counted 6 birds on the way home, then 7.
+
+On Saturday the weather was rainy. Ben walked to the market to buy a map. At the market, Ben met Chen, who was feeling calm. "Hello, Chen," said Ben. "Do you want some map?" Chen said yes, and they shared it together. Then Ben went home, and Chen stayed at the market until evening.
+
+On Friday the weather was rainy. Chen walked to the market to buy tea. At the market, Chen met Ivan, who was feeling tired. "Hello, Ivan," said Chen. "Do you want some tea?" Ivan said yes, and they shared it together. Then Chen went home, and Ivan stayed at the market until evening.
+
+On Saturday the weather was rainy. Asha walked to the park to buy apples. At the park, Asha met Ivan, who was feeling busy. "Hello, Ivan," said Asha. "Do you want some apples?" Ivan said yes, and they shared it together. Then Asha went home, and Ivan stayed at the park until evening. Asha counted 4 birds on the way home, then 5.
+
+On Saturday the weather was cold. Farah walked to the bakery to buy a map. At the bakery, Farah met Dina, who was feeling busy. "Hello, Dina," said Farah. "Do you want some map?" Dina said yes, and they shared it together. Then Farah went home, and Dina stayed at the bakery until evening.
+
+On Saturday the weather was cold. Dina walked to the school to buy flowers. At the school, Dina met Jade, who was feeling tired. "Hello, Jade," said Dina. "Do you want some flowers?" Jade said yes, and they shared it together. Then Dina went home, and Jade stayed at the school until evening.
+
+On Thursday the weather was rainy. Farah walked to the market to buy rice. At the market, Farah met Asha, who was feeling tired. "Hello, Asha," said Farah. "Do you want some rice?" Asha said yes, and they shared it together. Then Farah went home, and Asha stayed at the market until evening.
+
+On Wednesday the weather was sunny. Farah walked to the school to buy a map. At the school, Farah met Hana, who was feeling tired. "Hello, Hana," said Farah. "Do you want some map?" Hana said yes, and they shared it together. Then Farah went home, and Hana stayed at the school until evening. Farah counted 9 birds on the way home, then 10.
+
+On Friday the weather was warm. Dina walked to the library to buy coffee. At the library, Dina met Farah, who was feeling happy. "Hello, Farah," said Dina. "Do you want some coffee?" Farah said yes, and they shared it together. Then Dina went home, and Farah stayed at the library until evening. Dina counted 7 birds on the way home, then 8.
+
+On Thursday the weather was cold. Ben walked to the station to buy tea. At the station, Ben met Jade, who was feeling calm. "Hello, Jade," said Ben. "Do you want some tea?" Jade said yes, and they shared it together. Then Ben went home, and Jade stayed at the station until evening.
+
+On Thursday the weather was windy. Farah walked to the school to buy flowers. At the school, Farah met Ben, who was feeling hungry. "Hello, Ben," said Farah. "Do you want some flowers?" Ben said yes, and they shared it together. Then Farah went home, and Ben stayed at the school until evening.
+
+On Tuesday the weather was warm. Chen walked to the library to buy bread. At the library, Chen met Jade, who was feeling calm. "Hello, Jade," said Chen. "Do you want some bread?" Jade said yes, and they shared it together. Then Chen went home, and Jade stayed at the library until evening.
+
+On Tuesday the weather was warm. Chen walked to the river to buy a map. At the river, Chen met Hana, who was feeling busy. "Hello, Hana," said Chen. "Do you want some map?" Hana said yes, and they shared it together. Then Chen went home, and Hana stayed at the river until evening. Chen counted 2 birds on the way home, then 3.
+
+On Thursday the weather was cold. Ben walked to the river to buy a book. At the river, Ben met Ivan, who was feeling tired. "Hello, Ivan," said Ben. "Do you want some book?" Ivan said yes, and they shared it together. Then Ben went home, and Ivan stayed at the river until evening. Ben counted 5 birds on the way home, then 6.
+
+On Wednesday the weather was warm. Eli walked to the library to buy a map. At the library, Eli met Ivan, who was feeling calm. "Hello, Ivan," said Eli. "Do you want some map?" Ivan said yes, and they shared it together. Then Eli went home, and Ivan stayed at the library until evening.
+
+On Sunday the weather was warm. Asha walked to the station to buy flowers. At the station, Asha met Farah, who was feeling tired. "Hello, Farah," said Asha. "Do you want some flowers?" Farah said yes, and they shared it together. Then Asha went home, and Farah stayed at the station until evening.
+
+On Sunday the weather was cold. Ivan walked to the market to buy coffee. At the market, Ivan met Jade, who was feeling busy. "Hello, Jade," said Ivan. "Do you want some coffee?" Jade said yes, and they shared it together. Then Ivan went home, and Jade stayed at the market until evening. Ivan counted 4 birds on the way home, then 5.
+
+On Friday the weather was sunny. Chen walked to the station to buy apples. At the station, Chen met Jade, who was feeling curious. "Hello, Jade," said Chen. "Do you want some apples?" Jade said yes, and they shared it together. Then Chen went home, and Jade stayed at the station until evening.
+
+On Friday the weather was sunny. Ivan walked to the station to buy apples. At the station, Ivan met Jade, who was feeling tired. "Hello, Jade," said Ivan. "Do you want some apples?" Jade said yes, and they shared it together. Then Ivan went home, and Jade stayed at the station until evening. Ivan counted 2 birds on the way home, then 3.
+
+On Sunday the weather was sunny. Ben walked to the station to buy bread. At the station, Ben met Ivan, who was feeling calm. "Hello, Ivan," said Ben. "Do you want some bread?" Ivan said yes, and they shared it together. Then Ben went home, and Ivan stayed at the station until evening. Ben counted 5 birds on the way home, then 6.
+
+On Friday the weather was cold. Eli walked to the bakery to buy coffee. At the bakery, Eli met Hana, who was feeling hungry. "Hello, Hana," said Eli. "Do you want some coffee?" Hana said yes, and they shared it together. Then Eli went home, and Hana stayed at the bakery until evening.
+
+On Tuesday the weather was windy. Eli walked to the library to buy coffee. At the library, Eli met Ivan, who was feeling happy. "Hello, Ivan," said Eli. "Do you want some coffee?" Ivan said yes, and they shared it together. Then Eli went home, and Ivan stayed at the library until evening. Eli counted 7 birds on the way home, then 8.
+
+On Tuesday the weather was cloudy. Ben walked to the station to buy apples. At the station, Ben met Dina, who was feeling curious. "Hello, Dina," said Ben. "Do you want some apples?" Dina said yes, and they shared it together. Then Ben went home, and Dina stayed at the station until evening.
+
+On Tuesday the weather was windy. Chen walked to the library to buy rice. At the library, Chen met Farah, who was feeling tired. "Hello, Farah," said Chen. "Do you want some rice?" Farah said yes, and they shared it together. Then Chen went home, and Farah stayed at the library until evening.
+
+On Saturday the weather was cold. Ben walked to the station to buy a book. At the station, Ben met Gopal, who was feeling tired. "Hello, Gopal," said Ben. "Do you want some book?" Gopal said yes, and they shared it together. Then Ben went home, and Gopal stayed at the station until evening.
+
+On Tuesday the weather was rainy. Ivan walked to the park to buy flowers. At the park, Ivan met Gopal, who was feeling curious. "Hello, Gopal," said Ivan. "Do you want some flowers?" Gopal said yes, and they shared it together. Then Ivan went home, and Gopal stayed at the park until evening. Ivan counted 7 birds on the way home, then 8.
+
+On Thursday the weather was cloudy. Asha walked to the bakery to buy coffee. At the bakery, Asha met Farah, who was feeling happy. "Hello, Farah," said Asha. "Do you want some coffee?" Farah said yes, and they shared it together. Then Asha went home, and Farah stayed at the bakery until evening. Asha counted 6 birds on the way home, then 7.
+
+On Monday the weather was sunny. Ivan walked to the market to buy tea. At the market, Ivan met Ben, who was feeling curious. "Hello, Ben," said Ivan. "Do you want some tea?" Ben said yes, and they shared it together. Then Ivan went home, and Ben stayed at the market until evening. Ivan counted 4 birds on the way home, then 5.
+
+On Sunday the weather was cloudy. Eli walked to the school to buy flowers. At the school, Eli met Chen, who was feeling curious. "Hello, Chen," said Eli. "Do you want some flowers?" Chen said yes, and they shared it together. Then Eli went home, and Chen stayed at the school until evening. Eli counted 9 birds on the way home, then 10.
+
+On Sunday the weather was cloudy. Farah walked to the park to buy bread. At the park, Farah met Ben, who was feeling tired. "Hello, Ben," said Farah. "Do you want some bread?" Ben said yes, and they shared it together. Then Farah went home, and Ben stayed at the park until evening. Farah counted 3 birds on the way home, then 4.
+
+On Sunday the weather was rainy. Eli walked to the river to buy apples. At the river, Eli met Asha, who was feeling happy. "Hello, Asha," said Eli. "Do you want some apples?" Asha said yes, and they shared it together. Then Eli went home, and Asha stayed at the river until evening.
+
+On Thursday the weather was sunny. Dina walked to the park to buy apples. At the park, Dina met Ben, who was feeling curious. "Hello, Ben," said Dina. "Do you want some apples?" Ben said yes, and they shared it together. Then Dina went home, and Ben stayed at the park until evening.
+
+On Monday the weather was warm. Gopal walked to the bakery to buy a book. At the bakery, Gopal met Eli, who was feeling hungry. "Hello, Eli," said Gopal. "Do you want some book?" Eli said yes, and they shared it together. Then Gopal went home, and Eli stayed at the bakery until evening. Gopal counted 3 birds on the way home, then 4.
+
+On Tuesday the weather was rainy. Chen walked to the market to buy a book. At the market, Chen met Eli, who was feeling hungry. "Hello, Eli," said Chen. "Do you want some book?" Eli said yes, and they shared it together. Then Chen went home, and Eli stayed at the market until evening. Chen counted 5 birds on the way home, then 6.
+
+On Wednesday the weather was rainy. Eli walked to the bakery to buy a book. At the bakery, Eli met Hana, who was feeling happy. "Hello, Hana," said Eli. "Do you want some book?" Hana said yes, and they shared it together. Then Eli went home, and Hana stayed at the bakery until evening.
+
+On Friday the weather was windy. Asha walked to the market to buy tea. At the market, Asha met Jade, who was feeling tired. "Hello, Jade," said Asha. "Do you want some tea?" Jade said yes, and they shared it together. Then Asha went home, and Jade stayed at the market until evening.
+
+On Friday the weather was windy. Ben walked to the river to buy coffee. At the river, Ben met Gopal, who was feeling busy. "Hello, Gopal," said Ben. "Do you want some coffee?" Gopal said yes, and they shared it together. Then Ben went home, and Gopal stayed at the river until evening. Ben counted 5 birds on the way home, then 6.
+
+On Thursday the weather was rainy. Dina walked to the library to buy a book. At the library, Dina met Farah, who was feeling happy. "Hello, Farah," said Dina. "Do you want some book?" Farah said yes, and they shared it together. Then Dina went home, and Farah stayed at the library until evening.
+
+On Thursday the weather was cold. Asha walked to the river to buy rice. At the river, Asha met Ben, who was feeling happy. "Hello, Ben," said Asha. "Do you want some rice?" Ben said yes, and they shared it together. Then Asha went home, and Ben stayed at the river until evening. Asha counted 8 birds on the way home, then 9.
+
+On Saturday the weather was rainy. Ivan walked to the bakery to buy tea. At the bakery, Ivan met Eli, who was feeling happy. "Hello, Eli," said Ivan. "Do you want some tea?" Eli said yes, and they shared it together. Then Ivan went home, and Eli stayed at the bakery until evening. Ivan counted 4 birds on the way home, then 5.
+
+On Wednesday the weather was rainy. Eli walked to the market to buy rice. At the market, Eli met Hana, who was feeling busy. "Hello, Hana," said Eli. "Do you want some rice?" Hana said yes, and they shared it together. Then Eli went home, and Hana stayed at the market until evening. Eli counted 2 birds on the way home, then 3.
+
+On Monday the weather was rainy. Eli walked to the park to buy a book. At the park, Eli met Dina, who was feeling calm. "Hello, Dina," said Eli. "Do you want some book?" Dina said yes, and they shared it together. Then Eli went home, and Dina stayed at the park until evening. Eli counted 6 birds on the way home, then 7.
+
+On Monday the weather was rainy. Ivan walked to the library to buy bread. At the library, Ivan met Dina, who was feeling happy. "Hello, Dina," said Ivan. "Do you want some bread?" Dina said yes, and they shared it together. Then Ivan went home, and Dina stayed at the library until evening. Ivan counted 2 birds on the way home, then 3.
+
+On Saturday the weather was cold. Gopal walked to the park to buy rice. At the park, Gopal met Asha, who was feeling happy. "Hello, Asha," said Gopal. "Do you want some rice?" Asha said yes, and they shared it together. Then Gopal went home, and Asha stayed at the park until evening.
+
+On Sunday the weather was rainy. Ivan walked to the river to buy flowers. At the river, Ivan met Chen, who was feeling hungry. "Hello, Chen," said Ivan. "Do you want some flowers?" Chen said yes, and they shared it together. Then Ivan went home, and Chen stayed at the river until evening.
+
+On Monday the weather was cloudy. Chen walked to the river to buy a book. At the river, Chen met Eli, who was feeling busy. "Hello, Eli," said Chen. "Do you want some book?" Eli said yes, and they shared it together. Then Chen went home, and Eli stayed at the river until evening.
+
+On Sunday the weather was cloudy. Ivan walked to the bakery to buy bread. At the bakery, Ivan met Chen, who was feeling busy. "Hello, Chen," said Ivan. "Do you want some bread?" Chen said yes, and they shared it together. Then Ivan went home, and Chen stayed at the bakery until evening.
+
+On Tuesday the weather was cloudy. Dina walked to the market to buy bread. At the market, Dina met Ben, who was feeling curious. "Hello, Ben," said Dina. "Do you want some bread?" Ben said yes, and they shared it together. Then Dina went home, and Ben stayed at the market until evening.
+
+On Saturday the weather was sunny. Gopal walked to the bakery to buy bread. At the bakery, Gopal met Hana, who was feeling hungry. "Hello, Hana," said Gopal. "Do you want some bread?" Hana said yes, and they shared it together. Then Gopal went home, and Hana stayed at the bakery until evening.
+
+On Thursday the weather was sunny. Dina walked to the park to buy bread. At the park, Dina met Hana, who was feeling hungry. "Hello, Hana," said Dina. "Do you want some bread?" Hana said yes, and they shared it together. Then Dina went home, and Hana stayed at the park until evening.
+
+On Saturday the weather was cloudy. Ivan walked to the river to buy apples. At the river, Ivan met Ben, who was feeling calm. "Hello, Ben," said Ivan. "Do you want some apples?" Ben said yes, and they shared it together. Then Ivan went home, and Ben stayed at the river until evening. Ivan counted 3 birds on the way home, then 4.
+
+On Tuesday the weather was cloudy. Eli walked to the river to buy tea. At the river, Eli met Dina, who was feeling hungry. "Hello, Dina," said Eli. "Do you want some tea?" Dina said yes, and they shared it together. Then Eli went home, and Dina stayed at the river until evening.
+
+On Saturday the weather was rainy. Hana walked to the market to buy coffee. At the market, Hana met Gopal, who was feeling happy. "Hello, Gopal," said Hana. "Do you want some coffee?" Gopal said yes, and they shared it together. Then Hana went home, and Gopal stayed at the market until evening.
+
+On Wednesday the weather was rainy. Dina walked to the bakery to buy a book. At the bakery, Dina met Ben, who was feeling hungry. "Hello, Ben," said Dina. "Do you want some book?" Ben said yes, and they shared it together. Then Dina went home, and Ben stayed at the bakery until evening.
+
+On Monday the weather was windy. Eli walked to the market to buy coffee. At the market, Eli met Chen, who was feeling curious. "Hello, Chen," said Eli. "Do you want some coffee?" Chen said yes, and they shared it together. Then Eli went home, and Chen stayed at the market until evening.
+
+On Wednesday the weather was cloudy. Ben walked to the river to buy coffee. At the river, Ben met Dina, who was feeling busy. "Hello, Dina," said Ben. "Do you want some coffee?" Dina said yes, and they shared it together. Then Ben went home, and Dina stayed at the river until evening. Ben counted 9 birds on the way home, then 10.
+
+On Wednesday the weather was sunny. Hana walked to the bakery to buy tea. At the bakery, Hana met Ben, who was feeling calm. "Hello, Ben," said Hana. "Do you want some tea?" Ben said yes, and they shared it together. Then Hana went home, and Ben stayed at the bakery until evening. Hana counted 9 birds on the way home, then 10.
+
+On Thursday the weather was cold. Ben walked to the station to buy rice. At the station, Ben met Ivan, who was feeling tired. "Hello, Ivan," said Ben. "Do you want some rice?" Ivan said yes, and they shared it together. Then Ben went home, and Ivan stayed at the station until evening. Ben counted 3 birds on the way home, then 4.
+
+On Tuesday the weather was warm. Chen walked to the park to buy a map. At the park, Chen met Ivan, who was feeling hungry. "Hello, Ivan," said Chen. "Do you want some map?" Ivan said yes, and they shared it together. Then Chen went home, and Ivan stayed at the park until evening.
+
+On Thursday the weather was windy. Ben walked to the library to buy coffee. At the library, Ben met Farah, who was feeling happy. "Hello, Farah," said Ben. "Do you want some coffee?" Farah said yes, and they shared it together. Then Ben went home, and Farah stayed at the library until evening. Ben counted 9 birds on the way home, then 10.
+
+On Thursday the weather was rainy. Hana walked to the park to buy a book. At the park, Hana met Gopal, who was feeling calm. "Hello, Gopal," said Hana. "Do you want some book?" Gopal said yes, and they shared it together. Then Hana went home, and Gopal stayed at the park until evening. Hana counted 7 birds on the way home, then 8.
+
+On Sunday the weather was windy. Asha walked to the school to buy a map. At the school, Asha met Farah, who was feeling happy. "Hello, Farah," said Asha. "Do you want some map?" Farah said yes, and they shared it together. Then Asha went home, and Farah stayed at the school until evening.
+
+On Wednesday the weather was rainy. Dina walked to the river to buy rice. At the river, Dina met Asha, who was feeling happy. "Hello, Asha," said Dina. "Do you want some rice?" Asha said yes, and they shared it together. Then Dina went home, and Asha stayed at the river until evening. Dina counted 3 birds on the way home, then 4.
+
+On Sunday the weather was sunny. Farah walked to the school to buy rice. At the school, Farah met Gopal, who was feeling curious. "Hello, Gopal," said Farah. "Do you want some rice?" Gopal said yes, and they shared it together. Then Farah went home, and Gopal stayed at the school until evening. Farah counted 6 birds on the way home, then 7.
+
+On Friday the weather was rainy. Chen walked to the park to buy flowers. At the park, Chen met Dina, who was feeling tired. "Hello, Dina," said Chen. "Do you want some flowers?" Dina said yes, and they shared it together. Then Chen went home, and Dina stayed at the park until evening.
+
+On Friday the weather was warm. Gopal walked to the school to buy flowers. At the school, Gopal met Asha, who was feeling tired. "Hello, Asha," said Gopal. "Do you want some flowers?" Asha said yes, and they shared it together. Then Gopal went home, and Asha stayed at the school until evening.
+
+On Saturday the weather was rainy. Asha walked to the station to buy a book. At the station, Asha met Gopal, who was feeling calm. "Hello, Gopal," said Asha. "Do you want some book?" Gopal said yes, and they shared it together. Then Asha went home, and Gopal stayed at the station until evening. Asha counted 4 birds on the way home, then 5.
+
+On Wednesday the weather was rainy. Chen walked to the station to buy a map. At the station, Chen met Hana, who was feeling curious. "Hello, Hana," said Chen. "Do you want some map?" Hana said yes, and they shared it together. Then Chen went home, and Hana stayed at the station until evening.
+
+On Wednesday the weather was windy. Eli walked to the river to buy tea. At the river, Eli met Gopal, who was feeling busy. "Hello, Gopal," said Eli. "Do you want some tea?" Gopal said yes, and they shared it together. Then Eli went home, and Gopal stayed at the river until evening.
+
+On Monday the weather was cold. Ben walked to the river to buy a book. At the river, Ben met Chen, who was feeling busy. "Hello, Chen," said Ben. "Do you want some book?" Chen said yes, and they shared it together. Then Ben went home, and Chen stayed at the river until evening.
+
+On Wednesday the weather was windy. Hana walked to the library to buy coffee. At the library, Hana met Ivan, who was feeling calm. "Hello, Ivan," said Hana. "Do you want some coffee?" Ivan said yes, and they shared it together. Then Hana went home, and Ivan stayed at the library until evening. Hana counted 5 birds on the way home, then 6.
+
+On Friday the weather was sunny. Dina walked to the library to buy a map. At the library, Dina met Ben, who was feeling curious. "Hello, Ben," said Dina. "Do you want some map?" Ben said yes, and they shared it together. Then Dina went home, and Ben stayed at the library until evening. Dina counted 6 birds on the way home, then 7.
+
+On Thursday the weather was windy. Jade walked to the market to buy flowers. At the market, Jade met Dina, who was feeling hungry. "Hello, Dina," said Jade. "Do you want some flowers?" Dina said yes, and they shared it together. Then Jade went home, and Dina stayed at the market until evening.
+
+On Thursday the weather was rainy. Gopal walked to the park to buy bread. At the park, Gopal met Eli, who was feeling busy. "Hello, Eli," said Gopal. "Do you want some bread?" Eli said yes, and they shared it together. Then Gopal went home, and Eli stayed at the park until evening.
+
+On Monday the weather was rainy. Chen walked to the bakery to buy tea. At the bakery, Chen met Ivan, who was feeling tired. "Hello, Ivan," said Chen. "Do you want some tea?" Ivan said yes, and they shared it together. Then Chen went home, and Ivan stayed at the bakery until evening. Chen counted 9 birds on the way home, then 10.
+
+On Tuesday the weather was sunny. Gopal walked to the school to buy bread. At the school, Gopal met Eli, who was feeling calm. "Hello, Eli," said Gopal. "Do you want some bread?" Eli said yes, and they shared it together. Then Gopal went home, and Eli stayed at the school until evening.
+
+On Thursday the weather was warm. Hana walked to the market to buy apples. At the market, Hana met Jade, who was feeling calm. "Hello, Jade," said Hana. "Do you want some apples?" Jade said yes, and they shared it together. Then Hana went home, and Jade stayed at the market until evening.
+
+On Tuesday the weather was warm. Dina walked to the library to buy a book. At the library, Dina met Ben, who was feeling hungry. "Hello, Ben," said Dina. "Do you want some book?" Ben said yes, and they shared it together. Then Dina went home, and Ben stayed at the library until evening. Dina counted 9 birds on the way home, then 10.
+
+On Monday the weather was cold. Ben walked to the school to buy bread. At the school, Ben met Ivan, who was feeling tired. "Hello, Ivan," said Ben. "Do you want some bread?" Ivan said yes, and they shared it together. Then Ben went home, and Ivan stayed at the school until evening.
+
+On Friday the weather was cloudy. Asha walked to the library to buy rice. At the library, Asha met Eli, who was feeling calm. "Hello, Eli," said Asha. "Do you want some rice?" Eli said yes, and they shared it together. Then Asha went home, and Eli stayed at the library until evening.
+
+On Friday the weather was warm. Ben walked to the market to buy rice. At the market, Ben met Jade, who was feeling tired. "Hello, Jade," said Ben. "Do you want some rice?" Jade said yes, and they shared it together. Then Ben went home, and Jade stayed at the market until evening. Ben counted 5 birds on the way home, then 6.
+
+On Thursday the weather was rainy. Jade walked to the market to buy rice. At the market, Jade met Asha, who was feeling curious. "Hello, Asha," said Jade. "Do you want some rice?" Asha said yes, and they shared it together. Then Jade went home, and Asha stayed at the market until evening.
+
+On Friday the weather was cold. Dina walked to the bakery to buy tea. At the bakery, Dina met Hana, who was feeling happy. "Hello, Hana," said Dina. "Do you want some tea?" Hana said yes, and they shared it together. Then Dina went home, and Hana stayed at the bakery until evening.
+
+On Thursday the weather was cloudy. Eli walked to the market to buy tea. At the market, Eli met Asha, who was feeling hungry. "Hello, Asha," said Eli. "Do you want some tea?" Asha said yes, and they shared it together. Then Eli went home, and Asha stayed at the market until evening. Eli counted 6 birds on the way home, then 7.
+
+On Thursday the weather was sunny. Dina walked to the park to buy tea. At the park, Dina met Gopal, who was feeling hungry. "Hello, Gopal," said Dina. "Do you want some tea?" Gopal said yes, and they shared it together. Then Dina went home, and Gopal stayed at the park until evening. Dina counted 8 birds on the way home, then 9.
+
+On Sunday the weather was rainy. Farah walked to the library to buy bread. At the library, Farah met Gopal, who was feeling hungry. "Hello, Gopal," said Farah. "Do you want some bread?" Gopal said yes, and they shared it together. Then Farah went home, and Gopal stayed at the library until evening.
+
+On Wednesday the weather was cold. Ben walked to the station to buy tea. At the station, Ben met Dina, who was feeling tired. "Hello, Dina," said Ben. "Do you want some tea?" Dina said yes, and they shared it together. Then Ben went home, and Dina stayed at the station until evening. Ben counted 6 birds on the way home, then 7.
+
+On Friday the weather was cold. Eli walked to the bakery to buy coffee. At the bakery, Eli met Ben, who was feeling tired. "Hello, Ben," said Eli. "Do you want some coffee?" Ben said yes, and they shared it together. Then Eli went home, and Ben stayed at the bakery until evening. Eli counted 2 birds on the way home, then 3.
+
+On Tuesday the weather was sunny. Jade walked to the station to buy bread. At the station, Jade met Chen, who was feeling busy. "Hello, Chen," said Jade. "Do you want some bread?" Chen said yes, and they shared it together. Then Jade went home, and Chen stayed at the station until evening. Jade counted 2 birds on the way home, then 3.
+
+On Saturday the weather was rainy. Asha walked to the station to buy coffee. At the station, Asha met Chen, who was feeling hungry. "Hello, Chen," said Asha. "Do you want some coffee?" Chen said yes, and they shared it together. Then Asha went home, and Chen stayed at the station until evening. Asha counted 3 birds on the way home, then 4.
+
+On Saturday the weather was warm. Chen walked to the library to buy a book. At the library, Chen met Farah, who was feeling hungry. "Hello, Farah," said Chen. "Do you want some book?" Farah said yes, and they shared it together. Then Chen went home, and Farah stayed at the library until evening. Chen counted 6 birds on the way home, then 7.
+
+On Tuesday the weather was sunny. Gopal walked to the park to buy coffee. At the park, Gopal met Farah, who was feeling happy. "Hello, Farah," said Gopal. "Do you want some coffee?" Farah said yes, and they shared it together. Then Gopal went home, and Farah stayed at the park until evening. Gopal counted 3 birds on the way home, then 4.
+
+On Thursday the weather was rainy. Farah walked to the market to buy tea. At the market, Farah met Gopal, who was feeling curious. "Hello, Gopal," said Farah. "Do you want some tea?" Gopal said yes, and they shared it together. Then Farah went home, and Gopal stayed at the market until evening.
+
+On Tuesday the weather was rainy. Gopal walked to the market to buy coffee. At the market, Gopal met Ben, who was feeling busy. "Hello, Ben," said Gopal. "Do you want some coffee?" Ben said yes, and they shared it together. Then Gopal went home, and Ben stayed at the market until evening.
+
+On Monday the weather was cloudy. Dina walked to the park to buy coffee. At the park, Dina met Farah, who was feeling calm. "Hello, Farah," said Dina. "Do you want some coffee?" Farah said yes, and they shared it together. Then Dina went home, and Farah stayed at the park until evening. Dina counted 8 birds on the way home, then 9.
+
+On Monday the weather was sunny. Asha walked to the market to buy coffee. At the market, Asha met Gopal, who was feeling curious. "Hello, Gopal," said Asha. "Do you want some coffee?" Gopal said yes, and they shared it together. Then Asha went home, and Gopal stayed at the market until evening. Asha counted 3 birds on the way home, then 4.
+
+On Wednesday the weather was warm. Jade walked to the park to buy rice. At the park, Jade met Farah, who was feeling happy. "Hello, Farah," said Jade. "Do you want some rice?" Farah said yes, and they shared it together. Then Jade went home, and Farah stayed at the park until evening. Jade counted 7 birds on the way home, then 8.
+
+On Monday the weather was cold. Eli walked to the market to buy apples. At the market, Eli met Jade, who was feeling happy. "Hello, Jade," said Eli. "Do you want some apples?" Jade said yes, and they shared it together. Then Eli went home, and Jade stayed at the market until evening. Eli counted 9 birds on the way home, then 10.
+
+On Tuesday the weather was windy. Gopal walked to the station to buy coffee. At the station, Gopal met Eli, who was feeling tired. "Hello, Eli," said Gopal. "Do you want some coffee?" Eli said yes, and they shared it together. Then Gopal went home, and Eli stayed at the station until evening. Gopal counted 6 birds on the way home, then 7.
+
+On Thursday the weather was rainy. Chen walked to the park to buy a map. At the park, Chen met Dina, who was feeling busy. "Hello, Dina," said Chen. "Do you want some map?" Dina said yes, and they shared it together. Then Chen went home, and Dina stayed at the park until evening. Chen counted 5 birds on the way home, then 6.
+
+On Monday the weather was cloudy. Gopal walked to the library to buy flowers. At the library, Gopal met Chen, who was feeling happy. "Hello, Chen," said Gopal. "Do you want some flowers?" Chen said yes, and they shared it together. Then Gopal went home, and Chen stayed at the library until evening. Gopal counted 7 birds on the way home, then 8.
+
+On Wednesday the weather was warm. Chen walked to the market to buy apples. At the market, Chen met Gopal, who was feeling happy. "Hello, Gopal," said Chen. "Do you want some apples?" Gopal said yes, and they shared it together. Then Chen went home, and Gopal stayed at the market until evening. Chen counted 8 birds on the way home, then 9.
+
+On Tuesday the weather was windy. Hana walked to the library to buy tea. At the library, Hana met Jade, who was feeling calm. "Hello, Jade," said Hana. "Do you want some tea?" Jade said yes, and they shared it together. Then Hana went home, and Jade stayed at the library until evening.
+
+On Sunday the weather was rainy. Dina walked to the school to buy apples. At the school, Dina met Ivan, who was feeling curious. "Hello, Ivan," said Dina. "Do you want some apples?" Ivan said yes, and they shared it together. Then Dina went home, and Ivan stayed at the school until evening. Dina counted 6 birds on the way home, then 7.
+
+On Tuesday the weather was windy. Farah walked to the river to buy rice. At the river, Farah met Eli, who was feeling tired. "Hello, Eli," said Farah. "Do you want some rice?" Eli said yes, and they shared it together. Then Farah went home, and Eli stayed at the river until evening. Farah counted 5 birds on the way home, then 6.
+
+On Wednesday the weather was sunny. Chen walked to the bakery to buy tea. At the bakery, Chen met Eli, who was feeling calm. "Hello, Eli," said Chen. "Do you want some tea?" Eli said yes, and they shared it together. Then Chen went home, and Eli stayed at the bakery until evening. Chen counted 5 birds on the way home, then 6.
+
+On Saturday the weather was windy. Ivan walked to the library to buy apples. At the library, Ivan met Jade, who was feeling happy. "Hello, Jade," said Ivan. "Do you want some apples?" Jade said yes, and they shared it together. Then Ivan went home, and Jade stayed at the library until evening. Ivan counted 9 birds on the way home, then 10.
+
+On Wednesday the weather was cold. Dina walked to the park to buy bread. At the park, Dina met Hana, who was feeling happy. "Hello, Hana," said Dina. "Do you want some bread?" Hana said yes, and they shared it together. Then Dina went home, and Hana stayed at the park until evening. Dina counted 5 birds on the way home, then 6.
+
+On Thursday the weather was warm. Ben walked to the bakery to buy a book. At the bakery, Ben met Farah, who was feeling curious. "Hello, Farah," said Ben. "Do you want some book?" Farah said yes, and they shared it together. Then Ben went home, and Farah stayed at the bakery until evening.
+
+On Tuesday the weather was sunny. Asha walked to the river to buy a map. At the river, Asha met Ben, who was feeling curious. "Hello, Ben," said Asha. "Do you want some map?" Ben said yes, and they shared it together. Then Asha went home, and Ben stayed at the river until evening. Asha counted 2 birds on the way home, then 3.
+
+On Sunday the weather was sunny. Dina walked to the market to buy tea. At the market, Dina met Eli, who was feeling curious. "Hello, Eli," said Dina. "Do you want some tea?" Eli said yes, and they shared it together. Then Dina went home, and Eli stayed at the market until evening. Dina counted 7 birds on the way home, then 8.
+
+On Monday the weather was windy. Chen walked to the market to buy tea. At the market, Chen met Eli, who was feeling busy. "Hello, Eli," said Chen. "Do you want some tea?" Eli said yes, and they shared it together. Then Chen went home, and Eli stayed at the market until evening. Chen counted 8 birds on the way home, then 9.
+
+On Saturday the weather was warm. Ben walked to the river to buy a book. At the river, Ben met Gopal, who was feeling happy. "Hello, Gopal," said Ben. "Do you want some book?" Gopal said yes, and they shared it together. Then Ben went home, and Gopal stayed at the river until evening.
+
+On Saturday the weather was rainy. Gopal walked to the station to buy rice. At the station, Gopal met Eli, who was feeling calm. "Hello, Eli," said Gopal. "Do you want some rice?" Eli said yes, and they shared it together. Then Gopal went home, and Eli stayed at the station until evening.
+
+On Monday the weather was rainy. Eli walked to the station to buy flowers. At the station, Eli met Farah, who was feeling hungry. "Hello, Farah," said Eli. "Do you want some flowers?" Farah said yes, and they shared it together. Then Eli went home, and Farah stayed at the station until evening. Eli counted 8 birds on the way home, then 9.
+
+On Thursday the weather was sunny. Dina walked to the station to buy a book. At the station, Dina met Asha, who was feeling happy. "Hello, Asha," said Dina. "Do you want some book?" Asha said yes, and they shared it together. Then Dina went home, and Asha stayed at the station until evening. Dina counted 7 birds on the way home, then 8.
+
+On Monday the weather was warm. Hana walked to the library to buy bread. At the library, Hana met Chen, who was feeling tired. "Hello, Chen," said Hana. "Do you want some bread?" Chen said yes, and they shared it together. Then Hana went home, and Chen stayed at the library until evening.
+
+On Saturday the weather was warm. Gopal walked to the bakery to buy a map. At the bakery, Gopal met Ben, who was feeling tired. "Hello, Ben," said Gopal. "Do you want some map?" Ben said yes, and they shared it together. Then Gopal went home, and Ben stayed at the bakery until evening. Gopal counted 6 birds on the way home, then 7.
+
+On Monday the weather was windy. Chen walked to the library to buy apples. At the library, Chen met Ivan, who was feeling calm. "Hello, Ivan," said Chen. "Do you want some apples?" Ivan said yes, and they shared it together. Then Chen went home, and Ivan stayed at the library until evening.
+
+On Thursday the weather was rainy. Dina walked to the library to buy bread. At the library, Dina met Eli, who was feeling happy. "Hello, Eli," said Dina. "Do you want some bread?" Eli said yes, and they shared it together. Then Dina went home, and Eli stayed at the library until evening.
+
+On Saturday the weather was cold. Gopal walked to the river to buy a book. At the river, Gopal met Ben, who was feeling busy. "Hello, Ben," said Gopal. "Do you want some book?" Ben said yes, and they shared it together. Then Gopal went home, and Ben stayed at the river until evening. Gopal counted 5 birds on the way home, then 6.
+
+On Monday the weather was windy. Hana walked to the bakery to buy tea. At the bakery, Hana met Chen, who was feeling busy. "Hello, Chen," said Hana. "Do you want some tea?" Chen said yes, and they shared it together. Then Hana went home, and Chen stayed at the bakery until evening. Hana counted 7 birds on the way home, then 8.
+
+On Monday the weather was warm. Ben walked to the library to buy tea. At the library, Ben met Chen, who was feeling hungry. "Hello, Chen," said Ben. "Do you want some tea?" Chen said yes, and they shared it together. Then Ben went home, and Chen stayed at the library until evening. Ben counted 7 birds on the way home, then 8.
+
+On Friday the weather was cloudy. Ben walked to the bakery to buy coffee. At the bakery, Ben met Gopal, who was feeling curious. "Hello, Gopal," said Ben. "Do you want some coffee?" Gopal said yes, and they shared it together. Then Ben went home, and Gopal stayed at the bakery until evening.
+
+On Saturday the weather was rainy. Eli walked to the station to buy flowers. At the station, Eli met Dina, who was feeling calm. "Hello, Dina," said Eli. "Do you want some flowers?" Dina said yes, and they shared it together. Then Eli went home, and Dina stayed at the station until evening.
+
+On Thursday the weather was cold. Chen walked to the market to buy coffee. At the market, Chen met Asha, who was feeling calm. "Hello, Asha," said Chen. "Do you want some coffee?" Asha said yes, and they shared it together. Then Chen went home, and Asha stayed at the market until evening.
+
+On Thursday the weather was sunny. Hana walked to the school to buy coffee. At the school, Hana met Chen, who was feeling happy. "Hello, Chen," said Hana. "Do you want some coffee?" Chen said yes, and they shared it together. Then Hana went home, and Chen stayed at the school until evening. Hana counted 8 birds on the way home, then 9.
+
+On Friday the weather was warm. Farah walked to the school to buy coffee. At the school, Farah met Ben, who was feeling hungry. "Hello, Ben," said Farah. "Do you want some coffee?" Ben said yes, and they shared it together. Then Farah went home, and Ben stayed at the school until evening. Farah counted 4 birds on the way home, then 5.
+
+On Monday the weather was warm. Ben walked to the school to buy apples. At the school, Ben met Farah, who was feeling calm. "Hello, Farah," said Ben. "Do you want some apples?" Farah said yes, and they shared it together. Then Ben went home, and Farah stayed at the school until evening.
+
+On Friday the weather was cloudy. Chen walked to the school to buy apples. At the school, Chen met Asha, who was feeling hungry. "Hello, Asha," said Chen. "Do you want some apples?" Asha said yes, and they shared it together. Then Chen went home, and Asha stayed at the school until evening.
+
+On Sunday the weather was cold. Dina walked to the station to buy rice. At the station, Dina met Chen, who was feeling hungry. "Hello, Chen," said Dina. "Do you want some rice?" Chen said yes, and they shared it together. Then Dina went home, and Chen stayed at the station until evening.
+
+On Friday the weather was rainy. Dina walked to the school to buy a map. At the school, Dina met Ben, who was feeling tired. "Hello, Ben," said Dina. "Do you want some map?" Ben said yes, and they shared it together. Then Dina went home, and Ben stayed at the school until evening. Dina counted 6 birds on the way home, then 7.
+
+On Tuesday the weather was warm. Hana walked to the park to buy coffee. At the park, Hana met Chen, who was feeling curious. "Hello, Chen," said Hana. "Do you want some coffee?" Chen said yes, and they shared it together. Then Hana went home, and Chen stayed at the park until evening.
+
+On Tuesday the weather was cold. Dina walked to the park to buy bread. At the park, Dina met Farah, who was feeling calm. "Hello, Farah," said Dina. "Do you want some bread?" Farah said yes, and they shared it together. Then Dina went home, and Farah stayed at the park until evening. Dina counted 6 birds on the way home, then 7.
+
+On Monday the weather was warm. Farah walked to the library to buy rice. At the library, Farah met Gopal, who was feeling happy. "Hello, Gopal," said Farah. "Do you want some rice?" Gopal said yes, and they shared it together. Then Farah went home, and Gopal stayed at the library until evening.
+
+On Wednesday the weather was warm. Farah walked to the bakery to buy apples. At the bakery, Farah met Hana, who was feeling hungry. "Hello, Hana," said Farah. "Do you want some apples?" Hana said yes, and they shared it together. Then Farah went home, and Hana stayed at the bakery until evening.
+
+On Friday the weather was cold. Farah walked to the station to buy a map. At the station, Farah met Eli, who was feeling curious. "Hello, Eli," said Farah. "Do you want some map?" Eli said yes, and they shared it together. Then Farah went home, and Eli stayed at the station until evening. Farah counted 3 birds on the way home, then 4.
+
+On Wednesday the weather was warm. Hana walked to the library to buy bread. At the library, Hana met Dina, who was feeling curious. "Hello, Dina," said Hana. "Do you want some bread?" Dina said yes, and they shared it together. Then Hana went home, and Dina stayed at the library until evening. Hana counted 7 birds on the way home, then 8.
+
+On Wednesday the weather was warm. Asha walked to the library to buy a book. At the library, Asha met Jade, who was feeling hungry. "Hello, Jade," said Asha. "Do you want some book?" Jade said yes, and they shared it together. Then Asha went home, and Jade stayed at the library until evening. Asha counted 7 birds on the way home, then 8.
+
+On Friday the weather was cloudy. Asha walked to the station to buy tea. At the station, Asha met Chen, who was feeling happy. "Hello, Chen," said Asha. "Do you want some tea?" Chen said yes, and they shared it together. Then Asha went home, and Chen stayed at the station until evening. Asha counted 2 birds on the way home, then 3.
+
+On Friday the weather was rainy. Jade walked to the park to buy apples. At the park, Jade met Farah, who was feeling busy. "Hello, Farah," said Jade. "Do you want some apples?" Farah said yes, and they shared it together. Then Jade went home, and Farah stayed at the park until evening. Jade counted 6 birds on the way home, then 7.
+
+On Friday the weather was windy. Jade walked to the library to buy a map. At the library, Jade met Chen, who was feeling tired. "Hello, Chen," said Jade. "Do you want some map?" Chen said yes, and they shared it together. Then Jade went home, and Chen stayed at the library until evening. Jade counted 5 birds on the way home, then 6.
+
+On Saturday the weather was cold. Chen walked to the market to buy apples. At the market, Chen met Hana, who was feeling hungry. "Hello, Hana," said Chen. "Do you want some apples?" Hana said yes, and they shared it together. Then Chen went home, and Hana stayed at the market until evening.
+
+On Saturday the weather was warm. Gopal walked to the market to buy bread. At the market, Gopal met Eli, who was feeling curious. "Hello, Eli," said Gopal. "Do you want some bread?" Eli said yes, and they shared it together. Then Gopal went home, and Eli stayed at the market until evening.
+
+On Tuesday the weather was cold. Jade walked to the bakery to buy coffee. At the bakery, Jade met Hana, who was feeling happy. "Hello, Hana," said Jade. "Do you want some coffee?" Hana said yes, and they shared it together. Then Jade went home, and Hana stayed at the bakery until evening. Jade counted 2 birds on the way home, then 3.
+
+On Monday the weather was sunny. Gopal walked to the library to buy a book. At the library, Gopal met Chen, who was feeling happy. "Hello, Chen," said Gopal. "Do you want some book?" Chen said yes, and they shared it together. Then Gopal went home, and Chen stayed at the library until evening.
+
+On Friday the weather was warm. Dina walked to the station to buy tea. At the station, Dina met Chen, who was feeling hungry. "Hello, Chen," said Dina. "Do you want some tea?" Chen said yes, and they shared it together. Then Dina went home, and Chen stayed at the station until evening.
+
+On Monday the weather was rainy. Gopal walked to the bakery to buy rice. At the bakery, Gopal met Chen, who was feeling hungry. "Hello, Chen," said Gopal. "Do you want some rice?" Chen said yes, and they shared it together. Then Gopal went home, and Chen stayed at the bakery until evening. Gopal counted 9 birds on the way home, then 10.
+
+On Saturday the weather was windy. Ivan walked to the station to buy flowers. At the station, Ivan met Asha, who was feeling happy. "Hello, Asha," said Ivan. "Do you want some flowers?" Asha said yes, and they shared it together. Then Ivan went home, and Asha stayed at the station until evening.
+
+On Wednesday the weather was cold. Hana walked to the library to buy apples. At the library, Hana met Chen, who was feeling hungry. "Hello, Chen," said Hana. "Do you want some apples?" Chen said yes, and they shared it together. Then Hana went home, and Chen stayed at the library until evening. Hana counted 7 birds on the way home, then 8.
+
+On Saturday the weather was warm. Eli walked to the park to buy flowers. At the park, Eli met Asha, who was feeling curious. "Hello, Asha," said Eli. "Do you want some flowers?" Asha said yes, and they shared it together. Then Eli went home, and Asha stayed at the park until evening. Eli counted 5 birds on the way home, then 6.
+
+On Wednesday the weather was cold. Ben walked to the market to buy a book. At the market, Ben met Ivan, who was feeling hungry. "Hello, Ivan," said Ben. "Do you want some book?" Ivan said yes, and they shared it together. Then Ben went home, and Ivan stayed at the market until evening. Ben counted 4 birds on the way home, then 5.
+
+On Friday the weather was cold. Farah walked to the station to buy a map. At the station, Farah met Dina, who was feeling calm. "Hello, Dina," said Farah. "Do you want some map?" Dina said yes, and they shared it together. Then Farah went home, and Dina stayed at the station until evening.
+
+On Sunday the weather was sunny. Ivan walked to the station to buy bread. At the station, Ivan met Hana, who was feeling calm. "Hello, Hana," said Ivan. "Do you want some bread?" Hana said yes, and they shared it together. Then Ivan went home, and Hana stayed at the station until evening.
+
+On Thursday the weather was warm. Dina walked to the school to buy tea. At the school, Dina met Eli, who was feeling busy. "Hello, Eli," said Dina. "Do you want some tea?" Eli said yes, and they shared it together. Then Dina went home, and Eli stayed at the school until evening. Dina counted 4 birds on the way home, then 5.
+
+On Monday the weather was warm. Chen walked to the market to buy apples. At the market, Chen met Asha, who was feeling tired. "Hello, Asha," said Chen. "Do you want some apples?" Asha said yes, and they shared it together. Then Chen went home, and Asha stayed at the market until evening. Chen counted 4 birds on the way home, then 5.
+
+On Saturday the weather was cloudy. Asha walked to the market to buy a book. At the market, Asha met Jade, who was feeling hungry. "Hello, Jade," said Asha. "Do you want some book?" Jade said yes, and they shared it together. Then Asha went home, and Jade stayed at the market until evening. Asha counted 3 birds on the way home, then 4.
+
+On Tuesday the weather was warm. Asha walked to the school to buy a map. At the school, Asha met Ben, who was feeling hungry. "Hello, Ben," said Asha. "Do you want some map?" Ben said yes, and they shared it together. Then Asha went home, and Ben stayed at the school until evening. Asha counted 8 birds on the way home, then 9.
+
+On Monday the weather was sunny. Ben walked to the library to buy tea. At the library, Ben met Dina, who was feeling happy. "Hello, Dina," said Ben. "Do you want some tea?" Dina said yes, and they shared it together. Then Ben went home, and Dina stayed at the library until evening.
+
+On Tuesday the weather was sunny. Ben walked to the station to buy apples. At the station, Ben met Eli, who was feeling hungry. "Hello, Eli," said Ben. "Do you want some apples?" Eli said yes, and they shared it together. Then Ben went home, and Eli stayed at the station until evening. Ben counted 7 birds on the way home, then 8.
+
+On Wednesday the weather was rainy. Farah walked to the park to buy bread. At the park, Farah met Gopal, who was feeling curious. "Hello, Gopal," said Farah. "Do you want some bread?" Gopal said yes, and they shared it together. Then Farah went home, and Gopal stayed at the park until evening. Farah counted 7 birds on the way home, then 8.
+
+On Friday the weather was cloudy. Farah walked to the station to buy rice. At the station, Farah met Ivan, who was feeling happy. "Hello, Ivan," said Farah. "Do you want some rice?" Ivan said yes, and they shared it together. Then Farah went home, and Ivan stayed at the station until evening.
+
+On Wednesday the weather was windy. Asha walked to the bakery to buy apples. At the bakery, Asha met Gopal, who was feeling hungry. "Hello, Gopal," said Asha. "Do you want some apples?" Gopal said yes, and they shared it together. Then Asha went home, and Gopal stayed at the bakery until evening. Asha counted 5 birds on the way home, then 6.
+
+On Monday the weather was warm. Ben walked to the library to buy flowers. At the library, Ben met Eli, who was feeling tired. "Hello, Eli," said Ben. "Do you want some flowers?" Eli said yes, and they shared it together. Then Ben went home, and Eli stayed at the library until evening. Ben counted 2 birds on the way home, then 3.
+
+On Thursday the weather was cloudy. Asha walked to the station to buy apples. At the station, Asha met Farah, who was feeling tired. "Hello, Farah," said Asha. "Do you want some apples?" Farah said yes, and they shared it together. Then Asha went home, and Farah stayed at the station until evening.
+
+On Friday the weather was cold. Jade walked to the school to buy rice. At the school, Jade met Farah, who was feeling curious. "Hello, Farah," said Jade. "Do you want some rice?" Farah said yes, and they shared it together. Then Jade went home, and Farah stayed at the school until evening.
+
+On Saturday the weather was sunny. Dina walked to the library to buy apples. At the library, Dina met Hana, who was feeling calm. "Hello, Hana," said Dina. "Do you want some apples?" Hana said yes, and they shared it together. Then Dina went home, and Hana stayed at the library until evening.
+
+On Wednesday the weather was sunny. Ivan walked to the river to buy a map. At the river, Ivan met Ben, who was feeling calm. "Hello, Ben," said Ivan. "Do you want some map?" Ben said yes, and they shared it together. Then Ivan went home, and Ben stayed at the river until evening.
+
+On Wednesday the weather was cold. Ben walked to the river to buy bread. At the river, Ben met Gopal, who was feeling curious. "Hello, Gopal," said Ben. "Do you want some bread?" Gopal said yes, and they shared it together. Then Ben went home, and Gopal stayed at the river until evening. Ben counted 4 birds on the way home, then 5.
+
+On Friday the weather was warm. Gopal walked to the station to buy a book. At the station, Gopal met Dina, who was feeling hungry. "Hello, Dina," said Gopal. "Do you want some book?" Dina said yes, and they shared it together. Then Gopal went home, and Dina stayed at the station until evening.
+
+On Friday the weather was cold. Asha walked to the bakery to buy a map. At the bakery, Asha met Farah, who was feeling calm. "Hello, Farah," said Asha. "Do you want some map?" Farah said yes, and they shared it together. Then Asha went home, and Farah stayed at the bakery until evening.
+
+On Saturday the weather was rainy. Farah walked to the station to buy coffee. At the station, Farah met Chen, who was feeling busy. "Hello, Chen," said Farah. "Do you want some coffee?" Chen said yes, and they shared it together. Then Farah went home, and Chen stayed at the station until evening. Farah counted 7 birds on the way home, then 8.
+
+On Wednesday the weather was rainy. Hana walked to the bakery to buy tea. At the bakery, Hana met Dina, who was feeling hungry. "Hello, Dina," said Hana. "Do you want some tea?" Dina said yes, and they shared it together. Then Hana went home, and Dina stayed at the bakery until evening.
+
+On Tuesday the weather was cloudy. Jade walked to the river to buy a book. At the river, Jade met Chen, who was feeling curious. "Hello, Chen," said Jade. "Do you want some book?" Chen said yes, and they shared it together. Then Jade went home, and Chen stayed at the river until evening.
+
+On Tuesday the weather was rainy. Farah walked to the library to buy a map. At the library, Farah met Chen, who was feeling hungry. "Hello, Chen," said Farah. "Do you want some map?" Chen said yes, and they shared it together. Then Farah went home, and Chen stayed at the library until evening.
+
+On Tuesday the weather was cold. Chen walked to the library to buy flowers. At the library, Chen met Ben, who was feeling curious. "Hello, Ben," said Chen. "Do you want some flowers?" Ben said yes, and they shared it together. Then Chen went home, and Ben stayed at the library until evening.
+
+On Saturday the weather was sunny. Gopal walked to the library to buy apples. At the library, Gopal met Eli, who was feeling curious. "Hello, Eli," said Gopal. "Do you want some apples?" Eli said yes, and they shared it together. Then Gopal went home, and Eli stayed at the library until evening. Gopal counted 8 birds on the way home, then 9.
+
+On Sunday the weather was windy. Hana walked to the market to buy flowers. At the market, Hana met Asha, who was feeling hungry. "Hello, Asha," said Hana. "Do you want some flowers?" Asha said yes, and they shared it together. Then Hana went home, and Asha stayed at the market until evening. Hana counted 6 birds on the way home, then 7.
+
+On Friday the weather was cloudy. Hana walked to the library to buy rice. At the library, Hana met Asha, who was feeling calm. "Hello, Asha," said Hana. "Do you want some rice?" Asha said yes, and they shared it together. Then Hana went home, and Asha stayed at the library until evening. Hana counted 5 birds on the way home, then 6.
+
+On Saturday the weather was cloudy. Gopal walked to the school to buy tea. At the school, Gopal met Jade, who was feeling hungry. "Hello, Jade," said Gopal. "Do you want some tea?" Jade said yes, and they shared it together. Then Gopal went home, and Jade stayed at the school until evening.
+
+On Saturday the weather was sunny. Jade walked to the river to buy a book. At the river, Jade met Dina, who was feeling calm. "Hello, Dina," said Jade. "Do you want some book?" Dina said yes, and they shared it together. Then Jade went home, and Dina stayed at the river until evening. Jade counted 6 birds on the way home, then 7.
+
+On Saturday the weather was cloudy. Ben walked to the library to buy flowers. At the library, Ben met Gopal, who was feeling hungry. "Hello, Gopal," said Ben. "Do you want some flowers?" Gopal said yes, and they shared it together. Then Ben went home, and Gopal stayed at the library until evening. Ben counted 8 birds on the way home, then 9.
+
+On Friday the weather was cloudy. Hana walked to the market to buy flowers. At the market, Hana met Jade, who was feeling hungry. "Hello, Jade," said Hana. "Do you want some flowers?" Jade said yes, and they shared it together. Then Hana went home, and Jade stayed at the market until evening.
+
+On Thursday the weather was windy. Chen walked to the school to buy bread. At the school, Chen met Farah, who was feeling happy. "Hello, Farah," said Chen. "Do you want some bread?" Farah said yes, and they shared it together. Then Chen went home, and Farah stayed at the school until evening. Chen counted 5 birds on the way home, then 6.
+
+On Monday the weather was warm. Chen walked to the bakery to buy a map. At the bakery, Chen met Dina, who was feeling calm. "Hello, Dina," said Chen. "Do you want some map?" Dina said yes, and they shared it together. Then Chen went home, and Dina stayed at the bakery until evening.
+
+On Friday the weather was rainy. Hana walked to the market to buy a map. At the market, Hana met Ivan, who was feeling calm. "Hello, Ivan," said Hana. "Do you want some map?" Ivan said yes, and they shared it together. Then Hana went home, and Ivan stayed at the market until evening.
+
+On Thursday the weather was warm. Hana walked to the river to buy a book. At the river, Hana met Dina, who was feeling happy. "Hello, Dina," said Hana. "Do you want some book?" Dina said yes, and they shared it together. Then Hana went home, and Dina stayed at the river until evening.
+
+On Wednesday the weather was rainy. Jade walked to the river to buy bread. At the river, Jade met Farah, who was feeling calm. "Hello, Farah," said Jade. "Do you want some bread?" Farah said yes, and they shared it together. Then Jade went home, and Farah stayed at the river until evening. Jade counted 2 birds on the way home, then 3.
+
+On Friday the weather was rainy. Ben walked to the station to buy a map. At the station, Ben met Gopal, who was feeling happy. "Hello, Gopal," said Ben. "Do you want some map?" Gopal said yes, and they shared it together. Then Ben went home, and Gopal stayed at the station until evening. Ben counted 8 birds on the way home, then 9.
+
+On Thursday the weather was cold. Ivan walked to the school to buy flowers. At the school, Ivan met Dina, who was feeling tired. "Hello, Dina," said Ivan. "Do you want some flowers?" Dina said yes, and they shared it together. Then Ivan went home, and Dina stayed at the school until evening. Ivan counted 3 birds on the way home, then 4.
+
+On Sunday the weather was cold. Dina walked to the river to buy tea. At the river, Dina met Hana, who was feeling curious. "Hello, Hana," said Dina. "Do you want some tea?" Hana said yes, and they shared it together. Then Dina went home, and Hana stayed at the river until evening.
+
+On Sunday the weather was windy. Gopal walked to the park to buy a book. At the park, Gopal met Hana, who was feeling curious. "Hello, Hana," said Gopal. "Do you want some book?" Hana said yes, and they shared it together. Then Gopal went home, and Hana stayed at the park until evening.
+
+On Saturday the weather was rainy. Dina walked to the river to buy flowers. At the river, Dina met Eli, who was feeling calm. "Hello, Eli," said Dina. "Do you want some flowers?" Eli said yes, and they shared it together. Then Dina went home, and Eli stayed at the river until evening.
+
+On Wednesday the weather was cold. Hana walked to the school to buy rice. At the school, Hana met Asha, who was feeling hungry. "Hello, Asha," said Hana. "Do you want some rice?" Asha said yes, and they shared it together. Then Hana went home, and Asha stayed at the school until evening. Hana counted 9 birds on the way home, then 10.
+
+On Saturday the weather was rainy. Hana walked to the bakery to buy apples. At the bakery, Hana met Gopal, who was feeling tired. "Hello, Gopal," said Hana. "Do you want some apples?" Gopal said yes, and they shared it together. Then Hana went home, and Gopal stayed at the bakery until evening.
+
+On Sunday the weather was cold. Gopal walked to the market to buy a map. At the market, Gopal met Asha, who was feeling busy. "Hello, Asha," said Gopal. "Do you want some map?" Asha said yes, and they shared it together. Then Gopal went home, and Asha stayed at the market until evening.
+
+On Tuesday the weather was sunny. Jade walked to the river to buy bread. At the river, Jade met Asha, who was feeling hungry. "Hello, Asha," said Jade. "Do you want some bread?" Asha said yes, and they shared it together. Then Jade went home, and Asha stayed at the river until evening. Jade counted 3 birds on the way home, then 4.
+
+On Tuesday the weather was windy. Jade walked to the school to buy tea. At the school, Jade met Chen, who was feeling curious. "Hello, Chen," said Jade. "Do you want some tea?" Chen said yes, and they shared it together. Then Jade went home, and Chen stayed at the school until evening.
+
+On Friday the weather was cloudy. Dina walked to the school to buy a book. At the school, Dina met Gopal, who was feeling busy. "Hello, Gopal," said Dina. "Do you want some book?" Gopal said yes, and they shared it together. Then Dina went home, and Gopal stayed at the school until evening.
+
+On Tuesday the weather was windy. Ben walked to the school to buy rice. At the school, Ben met Ivan, who was feeling hungry. "Hello, Ivan," said Ben. "Do you want some rice?" Ivan said yes, and they shared it together. Then Ben went home, and Ivan stayed at the school until evening. Ben counted 3 birds on the way home, then 4.
+
+On Wednesday the weather was windy. Hana walked to the bakery to buy apples. At the bakery, Hana met Ben, who was feeling tired. "Hello, Ben," said Hana. "Do you want some apples?" Ben said yes, and they shared it together. Then Hana went home, and Ben stayed at the bakery until evening.
+
+On Thursday the weather was windy. Hana walked to the bakery to buy bread. At the bakery, Hana met Jade, who was feeling tired. "Hello, Jade," said Hana. "Do you want some bread?" Jade said yes, and they shared it together. Then Hana went home, and Jade stayed at the bakery until evening.
+
+On Tuesday the weather was rainy. Dina walked to the library to buy bread. At the library, Dina met Hana, who was feeling calm. "Hello, Hana," said Dina. "Do you want some bread?" Hana said yes, and they shared it together. Then Dina went home, and Hana stayed at the library until evening.
+
+On Wednesday the weather was windy. Hana walked to the school to buy coffee. At the school, Hana met Eli, who was feeling calm. "Hello, Eli," said Hana. "Do you want some coffee?" Eli said yes, and they shared it together. Then Hana went home, and Eli stayed at the school until evening.
+
+On Saturday the weather was cloudy. Ben walked to the river to buy a map. At the river, Ben met Chen, who was feeling happy. "Hello, Chen," said Ben. "Do you want some map?" Chen said yes, and they shared it together. Then Ben went home, and Chen stayed at the river until evening. Ben counted 2 birds on the way home, then 3.
+
+On Thursday the weather was cold. Farah walked to the bakery to buy coffee. At the bakery, Farah met Ben, who was feeling happy. "Hello, Ben," said Farah. "Do you want some coffee?" Ben said yes, and they shared it together. Then Farah went home, and Ben stayed at the bakery until evening. Farah counted 8 birds on the way home, then 9.
+
+On Wednesday the weather was windy. Chen walked to the market to buy a map. At the market, Chen met Farah, who was feeling busy. "Hello, Farah," said Chen. "Do you want some map?" Farah said yes, and they shared it together. Then Chen went home, and Farah stayed at the market until evening.
+
+On Thursday the weather was rainy. Dina walked to the station to buy a map. At the station, Dina met Eli, who was feeling busy. "Hello, Eli," said Dina. "Do you want some map?" Eli said yes, and they shared it together. Then Dina went home, and Eli stayed at the station until evening. Dina counted 6 birds on the way home, then 7.
+
+On Thursday the weather was rainy. Eli walked to the school to buy coffee. At the school, Eli met Farah, who was feeling busy. "Hello, Farah," said Eli. "Do you want some coffee?" Farah said yes, and they shared it together. Then Eli went home, and Farah stayed at the school until evening.
+
+On Sunday the weather was sunny. Ivan walked to the library to buy coffee. At the library, Ivan met Farah, who was feeling curious. "Hello, Farah," said Ivan. "Do you want some coffee?" Farah said yes, and they shared it together. Then Ivan went home, and Farah stayed at the library until evening. Ivan counted 6 birds on the way home, then 7.
+
+On Thursday the weather was cloudy. Chen walked to the school to buy bread. At the school, Chen met Ben, who was feeling busy. "Hello, Ben," said Chen. "Do you want some bread?" Ben said yes, and they shared it together. Then Chen went home, and Ben stayed at the school until evening.
+
+On Monday the weather was sunny. Ivan walked to the station to buy rice. At the station, Ivan met Asha, who was feeling happy. "Hello, Asha," said Ivan. "Do you want some rice?" Asha said yes, and they shared it together. Then Ivan went home, and Asha stayed at the station until evening. Ivan counted 9 birds on the way home, then 10.
+
+On Friday the weather was cold. Jade walked to the school to buy flowers. At the school, Jade met Asha, who was feeling hungry. "Hello, Asha," said Jade. "Do you want some flowers?" Asha said yes, and they shared it together. Then Jade went home, and Asha stayed at the school until evening.
+
+On Saturday the weather was cloudy. Jade walked to the library to buy bread. At the library, Jade met Ben, who was feeling calm. "Hello, Ben," said Jade. "Do you want some bread?" Ben said yes, and they shared it together. Then Jade went home, and Ben stayed at the library until evening.
+
+On Sunday the weather was sunny. Chen walked to the river to buy a book. At the river, Chen met Ben, who was feeling calm. "Hello, Ben," said Chen. "Do you want some book?" Ben said yes, and they shared it together. Then Chen went home, and Ben stayed at the river until evening.
+
+On Sunday the weather was rainy. Asha walked to the school to buy a book. At the school, Asha met Farah, who was feeling busy. "Hello, Farah," said Asha. "Do you want some book?" Farah said yes, and they shared it together. Then Asha went home, and Farah stayed at the school until evening.
+
+On Wednesday the weather was sunny. Eli walked to the station to buy bread. At the station, Eli met Chen, who was feeling calm. "Hello, Chen," said Eli. "Do you want some bread?" Chen said yes, and they shared it together. Then Eli went home, and Chen stayed at the station until evening.
+
+On Sunday the weather was sunny. Jade walked to the station to buy bread. At the station, Jade met Asha, who was feeling calm. "Hello, Asha," said Jade. "Do you want some bread?" Asha said yes, and they shared it together. Then Jade went home, and Asha stayed at the station until evening.
+
+On Saturday the weather was windy. Gopal walked to the market to buy bread. At the market, Gopal met Hana, who was feeling busy. "Hello, Hana," said Gopal. "Do you want some bread?" Hana said yes, and they shared it together. Then Gopal went home, and Hana stayed at the market until evening.
+
+On Friday the weather was sunny. Chen walked to the school to buy flowers. At the school, Chen met Hana, who was feeling happy. "Hello, Hana," said Chen. "Do you want some flowers?" Hana said yes, and they shared it together. Then Chen went home, and Hana stayed at the school until evening.
+
+On Thursday the weather was sunny. Dina walked to the river to buy bread. At the river, Dina met Chen, who was feeling happy. "Hello, Chen," said Dina. "Do you want some bread?" Chen said yes, and they shared it together. Then Dina went home, and Chen stayed at the river until evening.
+
+On Tuesday the weather was windy. Ben walked to the library to buy apples. At the library, Ben met Jade, who was feeling happy. "Hello, Jade," said Ben. "Do you want some apples?" Jade said yes, and they shared it together. Then Ben went home, and Jade stayed at the library until evening. Ben counted 5 birds on the way home, then 6.
+
+On Sunday the weather was cloudy. Hana walked to the market to buy a map. At the market, Hana met Chen, who was feeling hungry. "Hello, Chen," said Hana. "Do you want some map?" Chen said yes, and they shared it together. Then Hana went home, and Chen stayed at the market until evening.
+
+On Thursday the weather was cloudy. Chen walked to the park to buy coffee. At the park, Chen met Ben, who was feeling curious. "Hello, Ben," said Chen. "Do you want some coffee?" Ben said yes, and they shared it together. Then Chen went home, and Ben stayed at the park until evening.
+
+On Monday the weather was cloudy. Asha walked to the market to buy bread. At the market, Asha met Jade, who was feeling hungry. "Hello, Jade," said Asha. "Do you want some bread?" Jade said yes, and they shared it together. Then Asha went home, and Jade stayed at the market until evening.
+
+On Saturday the weather was warm. Ben walked to the park to buy rice. At the park, Ben met Gopal, who was feeling tired. "Hello, Gopal," said Ben. "Do you want some rice?" Gopal said yes, and they shared it together. Then Ben went home, and Gopal stayed at the park until evening.
+
+On Friday the weather was cloudy. Hana walked to the park to buy a map. At the park, Hana met Asha, who was feeling calm. "Hello, Asha," said Hana. "Do you want some map?" Asha said yes, and they shared it together. Then Hana went home, and Asha stayed at the park until evening. Hana counted 4 birds on the way home, then 5.
+
+On Saturday the weather was windy. Chen walked to the park to buy a book. At the park, Chen met Ben, who was feeling calm. "Hello, Ben," said Chen. "Do you want some book?" Ben said yes, and they shared it together. Then Chen went home, and Ben stayed at the park until evening. Chen counted 9 birds on the way home, then 10.
+
+On Monday the weather was warm. Eli walked to the park to buy rice. At the park, Eli met Farah, who was feeling hungry. "Hello, Farah," said Eli. "Do you want some rice?" Farah said yes, and they shared it together. Then Eli went home, and Farah stayed at the park until evening.
+
+On Sunday the weather was cold. Jade walked to the school to buy bread. At the school, Jade met Farah, who was feeling busy. "Hello, Farah," said Jade. "Do you want some bread?" Farah said yes, and they shared it together. Then Jade went home, and Farah stayed at the school until evening.
+
+On Thursday the weather was cloudy. Jade walked to the library to buy flowers. At the library, Jade met Gopal, who was feeling calm. "Hello, Gopal," said Jade. "Do you want some flowers?" Gopal said yes, and they shared it together. Then Jade went home, and Gopal stayed at the library until evening.
+
+On Wednesday the weather was rainy. Dina walked to the park to buy bread. At the park, Dina met Hana, who was feeling curious. "Hello, Hana," said Dina. "Do you want some bread?" Hana said yes, and they shared it together. Then Dina went home, and Hana stayed at the park until evening. Dina counted 2 birds on the way home, then 3.
+
+On Wednesday the weather was warm. Eli walked to the school to buy a book. At the school, Eli met Chen, who was feeling hungry. "Hello, Chen," said Eli. "Do you want some book?" Chen said yes, and they shared it together. Then Eli went home, and Chen stayed at the school until evening.
+
+On Friday the weather was warm. Hana walked to the bakery to buy apples. At the bakery, Hana met Farah, who was feeling calm. "Hello, Farah," said Hana. "Do you want some apples?" Farah said yes, and they shared it together. Then Hana went home, and Farah stayed at the bakery until evening.
+
+On Saturday the weather was windy. Dina walked to the park to buy bread. At the park, Dina met Jade, who was feeling calm. "Hello, Jade," said Dina. "Do you want some bread?" Jade said yes, and they shared it together. Then Dina went home, and Jade stayed at the park until evening.
+
+On Thursday the weather was warm. Eli walked to the school to buy flowers. At the school, Eli met Asha, who was feeling happy. "Hello, Asha," said Eli. "Do you want some flowers?" Asha said yes, and they shared it together. Then Eli went home, and Asha stayed at the school until evening.
+
+On Friday the weather was warm. Farah walked to the library to buy flowers. At the library, Farah met Ben, who was feeling curious. "Hello, Ben," said Farah. "Do you want some flowers?" Ben said yes, and they shared it together. Then Farah went home, and Ben stayed at the library until evening.
+
+On Tuesday the weather was cold. Ivan walked to the station to buy tea. At the station, Ivan met Farah, who was feeling tired. "Hello, Farah," said Ivan. "Do you want some tea?" Farah said yes, and they shared it together. Then Ivan went home, and Farah stayed at the station until evening. Ivan counted 6 birds on the way home, then 7.
+
+On Tuesday the weather was sunny. Farah walked to the station to buy a book. At the station, Farah met Jade, who was feeling calm. "Hello, Jade," said Farah. "Do you want some book?" Jade said yes, and they shared it together. Then Farah went home, and Jade stayed at the station until evening. Farah counted 3 birds on the way home, then 4.
+
+On Tuesday the weather was rainy. Farah walked to the school to buy apples. At the school, Farah met Hana, who was feeling busy. "Hello, Hana," said Farah. "Do you want some apples?" Hana said yes, and they shared it together. Then Farah went home, and Hana stayed at the school until evening. Farah counted 6 birds on the way home, then 7.
+
+On Tuesday the weather was warm. Ivan walked to the market to buy bread. At the market, Ivan met Asha, who was feeling calm. "Hello, Asha," said Ivan. "Do you want some bread?" Asha said yes, and they shared it together. Then Ivan went home, and Asha stayed at the market until evening.
+
+On Thursday the weather was sunny. Dina walked to the school to buy rice. At the school, Dina met Eli, who was feeling calm. "Hello, Eli," said Dina. "Do you want some rice?" Eli said yes, and they shared it together. Then Dina went home, and Eli stayed at the school until evening.
+
+On Wednesday the weather was cold. Jade walked to the park to buy bread. At the park, Jade met Chen, who was feeling tired. "Hello, Chen," said Jade. "Do you want some bread?" Chen said yes, and they shared it together. Then Jade went home, and Chen stayed at the park until evening. Jade counted 2 birds on the way home, then 3.
+
+On Sunday the weather was cloudy. Asha walked to the bakery to buy a map. At the bakery, Asha met Jade, who was feeling calm. "Hello, Jade," said Asha. "Do you want some map?" Jade said yes, and they shared it together. Then Asha went home, and Jade stayed at the bakery until evening. Asha counted 3 birds on the way home, then 4.
+
+On Wednesday the weather was rainy. Jade walked to the market to buy apples. At the market, Jade met Gopal, who was feeling busy. "Hello, Gopal," said Jade. "Do you want some apples?" Gopal said yes, and they shared it together. Then Jade went home, and Gopal stayed at the market until evening. Jade counted 3 birds on the way home, then 4.
+
+On Sunday the weather was cold. Ivan walked to the library to buy coffee. At the library, Ivan met Gopal, who was feeling curious. "Hello, Gopal," said Ivan. "Do you want some coffee?" Gopal said yes, and they shared it together. Then Ivan went home, and Gopal stayed at the library until evening.
+
+On Wednesday the weather was sunny. Dina walked to the market to buy rice. At the market, Dina met Chen, who was feeling busy. "Hello, Chen," said Dina. "Do you want some rice?" Chen said yes, and they shared it together. Then Dina went home, and Chen stayed at the market until evening.
+
+On Monday the weather was sunny. Asha walked to the school to buy coffee. At the school, Asha met Eli, who was feeling tired. "Hello, Eli," said Asha. "Do you want some coffee?" Eli said yes, and they shared it together. Then Asha went home, and Eli stayed at the school until evening. Asha counted 2 birds on the way home, then 3.
+
+On Sunday the weather was cloudy. Dina walked to the bakery to buy coffee. At the bakery, Dina met Eli, who was feeling happy. "Hello, Eli," said Dina. "Do you want some coffee?" Eli said yes, and they shared it together. Then Dina went home, and Eli stayed at the bakery until evening. Dina counted 7 birds on the way home, then 8.
+
+On Thursday the weather was windy. Eli walked to the market to buy a map. At the market, Eli met Gopal, who was feeling tired. "Hello, Gopal," said Eli. "Do you want some map?" Gopal said yes, and they shared it together. Then Eli went home, and Gopal stayed at the market until evening. Eli counted 4 birds on the way home, then 5.
+
+On Sunday the weather was sunny. Asha walked to the river to buy tea. At the river, Asha met Hana, who was feeling tired. "Hello, Hana," said Asha. "Do you want some tea?" Hana said yes, and they shared it together. Then Asha went home, and Hana stayed at the river until evening.
+
+On Saturday the weather was cold. Dina walked to the bakery to buy a map. At the bakery, Dina met Ben, who was feeling calm. "Hello, Ben," said Dina. "Do you want some map?" Ben said yes, and they shared it together. Then Dina went home, and Ben stayed at the bakery until evening.
+
+On Thursday the weather was rainy. Gopal walked to the river to buy apples. At the river, Gopal met Asha, who was feeling curious. "Hello, Asha," said Gopal. "Do you want some apples?" Asha said yes, and they shared it together. Then Gopal went home, and Asha stayed at the river until evening.
+
+On Tuesday the weather was rainy. Hana walked to the river to buy a map. At the river, Hana met Ben, who was feeling tired. "Hello, Ben," said Hana. "Do you want some map?" Ben said yes, and they shared it together. Then Hana went home, and Ben stayed at the river until evening.
+
+On Thursday the weather was cold. Chen walked to the bakery to buy a book. At the bakery, Chen met Hana, who was feeling curious. "Hello, Hana," said Chen. "Do you want some book?" Hana said yes, and they shared it together. Then Chen went home, and Hana stayed at the bakery until evening. Chen counted 5 birds on the way home, then 6.
+
+On Wednesday the weather was cold. Chen walked to the park to buy rice. At the park, Chen met Asha, who was feeling curious. "Hello, Asha," said Chen. "Do you want some rice?" Asha said yes, and they shared it together. Then Chen went home, and Asha stayed at the park until evening. Chen counted 7 birds on the way home, then 8.
+
+On Friday the weather was sunny. Hana walked to the market to buy a book. At the market, Hana met Jade, who was feeling hungry. "Hello, Jade," said Hana. "Do you want some book?" Jade said yes, and they shared it together. Then Hana went home, and Jade stayed at the market until evening.
+
+On Monday the weather was rainy. Dina walked to the station to buy rice. At the station, Dina met Ivan, who was feeling tired. "Hello, Ivan," said Dina. "Do you want some rice?" Ivan said yes, and they shared it together. Then Dina went home, and Ivan stayed at the station until evening.
+
+On Monday the weather was windy. Gopal walked to the library to buy tea. At the library, Gopal met Eli, who was feeling curious. "Hello, Eli," said Gopal. "Do you want some tea?" Eli said yes, and they shared it together. Then Gopal went home, and Eli stayed at the library until evening. Gopal counted 4 birds on the way home, then 5.
+
+On Thursday the weather was warm. Asha walked to the library to buy bread. At the library, Asha met Eli, who was feeling curious. "Hello, Eli," said Asha. "Do you want some bread?" Eli said yes, and they shared it together. Then Asha went home, and Eli stayed at the library until evening.
+
+On Tuesday the weather was rainy. Hana walked to the school to buy rice. At the school, Hana met Asha, who was feeling calm. "Hello, Asha," said Hana. "Do you want some rice?" Asha said yes, and they shared it together. Then Hana went home, and Asha stayed at the school until evening. Hana counted 8 birds on the way home, then 9.
+
+On Tuesday the weather was cold. Dina walked to the bakery to buy a book. At the bakery, Dina met Eli, who was feeling busy. "Hello, Eli," said Dina. "Do you want some book?" Eli said yes, and they shared it together. Then Dina went home, and Eli stayed at the bakery until evening.
+
+On Sunday the weather was sunny. Chen walked to the bakery to buy apples. At the bakery, Chen met Dina, who was feeling busy. "Hello, Dina," said Chen. "Do you want some apples?" Dina said yes, and they shared it together. Then Chen went home, and Dina stayed at the bakery until evening.
+
+On Friday the weather was cloudy. Eli walked to the library to buy a book. At the library, Eli met Chen, who was feeling hungry. "Hello, Chen," said Eli. "Do you want some book?" Chen said yes, and they shared it together. Then Eli went home, and Chen stayed at the library until evening.
+
+On Monday the weather was cloudy. Dina walked to the library to buy bread. At the library, Dina met Eli, who was feeling hungry. "Hello, Eli," said Dina. "Do you want some bread?" Eli said yes, and they shared it together. Then Dina went home, and Eli stayed at the library until evening.
+
+On Wednesday the weather was rainy. Asha walked to the school to buy a map. At the school, Asha met Ivan, who was feeling hungry. "Hello, Ivan," said Asha. "Do you want some map?" Ivan said yes, and they shared it together. Then Asha went home, and Ivan stayed at the school until evening.
+
+On Sunday the weather was windy. Hana walked to the market to buy flowers. At the market, Hana met Ben, who was feeling tired. "Hello, Ben," said Hana. "Do you want some flowers?" Ben said yes, and they shared it together. Then Hana went home, and Ben stayed at the market until evening.
+
+On Monday the weather was cold. Eli walked to the library to buy a map. At the library, Eli met Dina, who was feeling hungry. "Hello, Dina," said Eli. "Do you want some map?" Dina said yes, and they shared it together. Then Eli went home, and Dina stayed at the library until evening. Eli counted 2 birds on the way home, then 3.
+
+On Monday the weather was rainy. Farah walked to the station to buy apples. At the station, Farah met Ivan, who was feeling hungry. "Hello, Ivan," said Farah. "Do you want some apples?" Ivan said yes, and they shared it together. Then Farah went home, and Ivan stayed at the station until evening. Farah counted 7 birds on the way home, then 8.
+
+On Saturday the weather was windy. Gopal walked to the park to buy apples. At the park, Gopal met Asha, who was feeling calm. "Hello, Asha," said Gopal. "Do you want some apples?" Asha said yes, and they shared it together. Then Gopal went home, and Asha stayed at the park until evening.
+
+On Tuesday the weather was sunny. Ivan walked to the library to buy bread. At the library, Ivan met Jade, who was feeling tired. "Hello, Jade," said Ivan. "Do you want some bread?" Jade said yes, and they shared it together. Then Ivan went home, and Jade stayed at the library until evening.
+
+On Friday the weather was sunny. Chen walked to the park to buy rice. At the park, Chen met Ben, who was feeling happy. "Hello, Ben," said Chen. "Do you want some rice?" Ben said yes, and they shared it together. Then Chen went home, and Ben stayed at the park until evening. Chen counted 5 birds on the way home, then 6.
+
+On Friday the weather was cold. Eli walked to the school to buy coffee. At the school, Eli met Asha, who was feeling hungry. "Hello, Asha," said Eli. "Do you want some coffee?" Asha said yes, and they shared it together. Then Eli went home, and Asha stayed at the school until evening. Eli counted 7 birds on the way home, then 8.
+
+On Monday the weather was windy. Ben walked to the market to buy rice. At the market, Ben met Chen, who was feeling calm. "Hello, Chen," said Ben. "Do you want some rice?" Chen said yes, and they shared it together. Then Ben went home, and Chen stayed at the market until evening.
+
+On Thursday the weather was cold. Eli walked to the market to buy apples. At the market, Eli met Ben, who was feeling busy. "Hello, Ben," said Eli. "Do you want some apples?" Ben said yes, and they shared it together. Then Eli went home, and Ben stayed at the market until evening.
+
+On Saturday the weather was windy. Dina walked to the river to buy coffee. At the river, Dina met Chen, who was feeling tired. "Hello, Chen," said Dina. "Do you want some coffee?" Chen said yes, and they shared it together. Then Dina went home, and Chen stayed at the river until evening.
+
+On Friday the weather was warm. Asha walked to the river to buy flowers. At the river, Asha met Gopal, who was feeling busy. "Hello, Gopal," said Asha. "Do you want some flowers?" Gopal said yes, and they shared it together. Then Asha went home, and Gopal stayed at the river until evening. Asha counted 2 birds on the way home, then 3.
+
+On Sunday the weather was rainy. Farah walked to the station to buy tea. At the station, Farah met Jade, who was feeling hungry. "Hello, Jade," said Farah. "Do you want some tea?" Jade said yes, and they shared it together. Then Farah went home, and Jade stayed at the station until evening. Farah counted 7 birds on the way home, then 8.
+
+On Friday the weather was cold. Gopal walked to the market to buy a map. At the market, Gopal met Ivan, who was feeling hungry. "Hello, Ivan," said Gopal. "Do you want some map?" Ivan said yes, and they shared it together. Then Gopal went home, and Ivan stayed at the market until evening.
+
+On Wednesday the weather was sunny. Dina walked to the river to buy bread. At the river, Dina met Gopal, who was feeling busy. "Hello, Gopal," said Dina. "Do you want some bread?" Gopal said yes, and they shared it together. Then Dina went home, and Gopal stayed at the river until evening. Dina counted 7 birds on the way home, then 8.
+
+On Tuesday the weather was cold. Gopal walked to the bakery to buy bread. At the bakery, Gopal met Dina, who was feeling calm. "Hello, Dina," said Gopal. "Do you want some bread?" Dina said yes, and they shared it together. Then Gopal went home, and Dina stayed at the bakery until evening.
+
+On Monday the weather was cloudy. Hana walked to the school to buy bread. At the school, Hana met Asha, who was feeling busy. "Hello, Asha," said Hana. "Do you want some bread?" Asha said yes, and they shared it together. Then Hana went home, and Asha stayed at the school until evening. Hana counted 6 birds on the way home, then 7.
+
+On Wednesday the weather was sunny. Ivan walked to the bakery to buy apples. At the bakery, Ivan met Asha, who was feeling busy. "Hello, Asha," said Ivan. "Do you want some apples?" Asha said yes, and they shared it together. Then Ivan went home, and Asha stayed at the bakery until evening. Ivan counted 5 birds on the way home, then 6.
+
+On Wednesday the weather was cloudy. Asha walked to the market to buy rice. At the market, Asha met Eli, who was feeling tired. "Hello, Eli," said Asha. "Do you want some rice?" Eli said yes, and they shared it together. Then Asha went home, and Eli stayed at the market until evening. Asha counted 6 birds on the way home, then 7.
+
+On Thursday the weather was sunny. Ben walked to the bakery to buy a book. At the bakery, Ben met Hana, who was feeling busy. "Hello, Hana," said Ben. "Do you want some book?" Hana said yes, and they shared it together. Then Ben went home, and Hana stayed at the bakery until evening. Ben counted 6 birds on the way home, then 7.
+
+On Saturday the weather was sunny. Gopal walked to the park to buy tea. At the park, Gopal met Eli, who was feeling hungry. "Hello, Eli," said Gopal. "Do you want some tea?" Eli said yes, and they shared it together. Then Gopal went home, and Eli stayed at the park until evening.
+
+On Tuesday the weather was warm. Hana walked to the river to buy flowers. At the river, Hana met Dina, who was feeling hungry. "Hello, Dina," said Hana. "Do you want some flowers?" Dina said yes, and they shared it together. Then Hana went home, and Dina stayed at the river until evening. Hana counted 6 birds on the way home, then 7.
+
+On Monday the weather was cold. Jade walked to the station to buy rice. At the station, Jade met Hana, who was feeling curious. "Hello, Hana," said Jade. "Do you want some rice?" Hana said yes, and they shared it together. Then Jade went home, and Hana stayed at the station until evening. Jade counted 8 birds on the way home, then 9.
+
+On Tuesday the weather was cold. Jade walked to the market to buy a map. At the market, Jade met Gopal, who was feeling curious. "Hello, Gopal," said Jade. "Do you want some map?" Gopal said yes, and they shared it together. Then Jade went home, and Gopal stayed at the market until evening.
+
+On Wednesday the weather was sunny. Hana walked to the park to buy tea. At the park, Hana met Eli, who was feeling happy. "Hello, Eli," said Hana. "Do you want some tea?" Eli said yes, and they shared it together. Then Hana went home, and Eli stayed at the park until evening. Hana counted 3 birds on the way home, then 4.
+
+On Friday the weather was windy. Jade walked to the station to buy bread. At the station, Jade met Farah, who was feeling calm. "Hello, Farah," said Jade. "Do you want some bread?" Farah said yes, and they shared it together. Then Jade went home, and Farah stayed at the station until evening. Jade counted 3 birds on the way home, then 4.
+
+On Thursday the weather was rainy. Ivan walked to the river to buy a book. At the river, Ivan met Dina, who was feeling hungry. "Hello, Dina," said Ivan. "Do you want some book?" Dina said yes, and they shared it together. Then Ivan went home, and Dina stayed at the river until evening. Ivan counted 5 birds on the way home, then 6.
+
+On Saturday the weather was cloudy. Jade walked to the school to buy apples. At the school, Jade met Eli, who was feeling calm. "Hello, Eli," said Jade. "Do you want some apples?" Eli said yes, and they shared it together. Then Jade went home, and Eli stayed at the school until evening. Jade counted 4 birds on the way home, then 5.
+
+On Sunday the weather was warm. Gopal walked to the market to buy flowers. At the market, Gopal met Ben, who was feeling busy. "Hello, Ben," said Gopal. "Do you want some flowers?" Ben said yes, and they shared it together. Then Gopal went home, and Ben stayed at the market until evening. Gopal counted 8 birds on the way home, then 9.
+
+On Sunday the weather was warm. Jade walked to the station to buy rice. At the station, Jade met Chen, who was feeling busy. "Hello, Chen," said Jade. "Do you want some rice?" Chen said yes, and they shared it together. Then Jade went home, and Chen stayed at the station until evening. Jade counted 9 birds on the way home, then 10.
+
+On Wednesday the weather was rainy. Hana walked to the river to buy a map. At the river, Hana met Eli, who was feeling calm. "Hello, Eli," said Hana. "Do you want some map?" Eli said yes, and they shared it together. Then Hana went home, and Eli stayed at the river until evening.
+
+On Monday the weather was cloudy. Jade walked to the river to buy a map. At the river, Jade met Gopal, who was feeling calm. "Hello, Gopal," said Jade. "Do you want some map?" Gopal said yes, and they shared it together. Then Jade went home, and Gopal stayed at the river until evening. Jade counted 6 birds on the way home, then 7.
+
+On Thursday the weather was warm. Chen walked to the park to buy a book. At the park, Chen met Ivan, who was feeling calm. "Hello, Ivan," said Chen. "Do you want some book?" Ivan said yes, and they shared it together. Then Chen went home, and Ivan stayed at the park until evening.
+
+On Wednesday the weather was cold. Ben walked to the park to buy tea. At the park, Ben met Farah, who was feeling calm. "Hello, Farah," said Ben. "Do you want some tea?" Farah said yes, and they shared it together. Then Ben went home, and Farah stayed at the park until evening.
+
+On Friday the weather was windy. Asha walked to the market to buy rice. At the market, Asha met Jade, who was feeling curious. "Hello, Jade," said Asha. "Do you want some rice?" Jade said yes, and they shared it together. Then Asha went home, and Jade stayed at the market until evening.
+
+On Friday the weather was warm. Eli walked to the bakery to buy flowers. At the bakery, Eli met Ivan, who was feeling hungry. "Hello, Ivan," said Eli. "Do you want some flowers?" Ivan said yes, and they shared it together. Then Eli went home, and Ivan stayed at the bakery until evening.
+
+On Friday the weather was cloudy. Gopal walked to the park to buy bread. At the park, Gopal met Hana, who was feeling curious. "Hello, Hana," said Gopal. "Do you want some bread?" Hana said yes, and they shared it together. Then Gopal went home, and Hana stayed at the park until evening. Gopal counted 2 birds on the way home, then 3.
+
+On Thursday the weather was rainy. Ben walked to the library to buy apples. At the library, Ben met Ivan, who was feeling busy. "Hello, Ivan," said Ben. "Do you want some apples?" Ivan said yes, and they shared it together. Then Ben went home, and Ivan stayed at the library until evening. Ben counted 4 birds on the way home, then 5.
+
+On Thursday the weather was warm. Dina walked to the station to buy flowers. At the station, Dina met Gopal, who was feeling busy. "Hello, Gopal," said Dina. "Do you want some flowers?" Gopal said yes, and they shared it together. Then Dina went home, and Gopal stayed at the station until evening. Dina counted 3 birds on the way home, then 4.
+
+On Monday the weather was rainy. Chen walked to the park to buy a map. At the park, Chen met Farah, who was feeling busy. "Hello, Farah," said Chen. "Do you want some map?" Farah said yes, and they shared it together. Then Chen went home, and Farah stayed at the park until evening. Chen counted 6 birds on the way home, then 7.
+
+On Friday the weather was rainy. Farah walked to the station to buy a book. At the station, Farah met Ivan, who was feeling busy. "Hello, Ivan," said Farah. "Do you want some book?" Ivan said yes, and they shared it together. Then Farah went home, and Ivan stayed at the station until evening. Farah counted 5 birds on the way home, then 6.
+
+On Wednesday the weather was warm. Gopal walked to the market to buy apples. At the market, Gopal met Chen, who was feeling hungry. "Hello, Chen," said Gopal. "Do you want some apples?" Chen said yes, and they shared it together. Then Gopal went home, and Chen stayed at the market until evening.
+
+On Wednesday the weather was cloudy. Asha walked to the market to buy bread. At the market, Asha met Gopal, who was feeling hungry. "Hello, Gopal," said Asha. "Do you want some bread?" Gopal said yes, and they shared it together. Then Asha went home, and Gopal stayed at the market until evening.
+
+On Friday the weather was sunny. Eli walked to the school to buy apples. At the school, Eli met Gopal, who was feeling hungry. "Hello, Gopal," said Eli. "Do you want some apples?" Gopal said yes, and they shared it together. Then Eli went home, and Gopal stayed at the school until evening. Eli counted 4 birds on the way home, then 5.
+
+On Sunday the weather was cloudy. Hana walked to the bakery to buy rice. At the bakery, Hana met Ivan, who was feeling busy. "Hello, Ivan," said Hana. "Do you want some rice?" Ivan said yes, and they shared it together. Then Hana went home, and Ivan stayed at the bakery until evening.
+
+On Tuesday the weather was cold. Chen walked to the station to buy apples. At the station, Chen met Dina, who was feeling busy. "Hello, Dina," said Chen. "Do you want some apples?" Dina said yes, and they shared it together. Then Chen went home, and Dina stayed at the station until evening.
+
+On Tuesday the weather was warm. Ben walked to the market to buy apples. At the market, Ben met Asha, who was feeling calm. "Hello, Asha," said Ben. "Do you want some apples?" Asha said yes, and they shared it together. Then Ben went home, and Asha stayed at the market until evening.
+
+On Saturday the weather was sunny. Jade walked to the school to buy bread. At the school, Jade met Gopal, who was feeling hungry. "Hello, Gopal," said Jade. "Do you want some bread?" Gopal said yes, and they shared it together. Then Jade went home, and Gopal stayed at the school until evening.
+
+On Wednesday the weather was rainy. Farah walked to the river to buy tea. At the river, Farah met Chen, who was feeling tired. "Hello, Chen," said Farah. "Do you want some tea?" Chen said yes, and they shared it together. Then Farah went home, and Chen stayed at the river until evening. Farah counted 3 birds on the way home, then 4.
+
+On Thursday the weather was warm. Jade walked to the park to buy tea. At the park, Jade met Ben, who was feeling calm. "Hello, Ben," said Jade. "Do you want some tea?" Ben said yes, and they shared it together. Then Jade went home, and Ben stayed at the park until evening. Jade counted 5 birds on the way home, then 6.
+
+On Friday the weather was cold. Gopal walked to the station to buy bread. At the station, Gopal met Asha, who was feeling tired. "Hello, Asha," said Gopal. "Do you want some bread?" Asha said yes, and they shared it together. Then Gopal went home, and Asha stayed at the station until evening. Gopal counted 4 birds on the way home, then 5.
+
+On Sunday the weather was windy. Jade walked to the park to buy bread. At the park, Jade met Chen, who was feeling curious. "Hello, Chen," said Jade. "Do you want some bread?" Chen said yes, and they shared it together. Then Jade went home, and Chen stayed at the park until evening. Jade counted 6 birds on the way home, then 7.
+
+On Saturday the weather was cloudy. Hana walked to the library to buy flowers. At the library, Hana met Ben, who was feeling busy. "Hello, Ben," said Hana. "Do you want some flowers?" Ben said yes, and they shared it together. Then Hana went home, and Ben stayed at the library until evening. Hana counted 6 birds on the way home, then 7.
+
+On Monday the weather was cold. Gopal walked to the market to buy tea. At the market, Gopal met Hana, who was feeling tired. "Hello, Hana," said Gopal. "Do you want some tea?" Hana said yes, and they shared it together. Then Gopal went home, and Hana stayed at the market until evening. Gopal counted 4 birds on the way home, then 5.
+
+On Monday the weather was rainy. Asha walked to the station to buy a map. At the station, Asha met Eli, who was feeling busy. "Hello, Eli," said Asha. "Do you want some map?" Eli said yes, and they shared it together. Then Asha went home, and Eli stayed at the station until evening.
+
+On Monday the weather was windy. Farah walked to the river to buy apples. At the river, Farah met Gopal, who was feeling curious. "Hello, Gopal," said Farah. "Do you want some apples?" Gopal said yes, and they shared it together. Then Farah went home, and Gopal stayed at the river until evening.
+
+On Wednesday the weather was cold. Gopal walked to the station to buy rice. At the station, Gopal met Dina, who was feeling calm. "Hello, Dina," said Gopal. "Do you want some rice?" Dina said yes, and they shared it together. Then Gopal went home, and Dina stayed at the station until evening. Gopal counted 2 birds on the way home, then 3.
+
+On Monday the weather was cold. Farah walked to the library to buy a book. At the library, Farah met Chen, who was feeling curious. "Hello, Chen," said Farah. "Do you want some book?" Chen said yes, and they shared it together. Then Farah went home, and Chen stayed at the library until evening.
+
+On Sunday the weather was cold. Chen walked to the station to buy coffee. At the station, Chen met Ivan, who was feeling tired. "Hello, Ivan," said Chen. "Do you want some coffee?" Ivan said yes, and they shared it together. Then Chen went home, and Ivan stayed at the station until evening. Chen counted 5 birds on the way home, then 6.
+
+On Wednesday the weather was windy. Gopal walked to the river to buy tea. At the river, Gopal met Jade, who was feeling busy. "Hello, Jade," said Gopal. "Do you want some tea?" Jade said yes, and they shared it together. Then Gopal went home, and Jade stayed at the river until evening. Gopal counted 9 birds on the way home, then 10.
+
+On Friday the weather was rainy. Chen walked to the bakery to buy coffee. At the bakery, Chen met Eli, who was feeling busy. "Hello, Eli," said Chen. "Do you want some coffee?" Eli said yes, and they shared it together. Then Chen went home, and Eli stayed at the bakery until evening. Chen counted 5 birds on the way home, then 6.
+
+On Friday the weather was rainy. Chen walked to the river to buy apples. At the river, Chen met Ben, who was feeling hungry. "Hello, Ben," said Chen. "Do you want some apples?" Ben said yes, and they shared it together. Then Chen went home, and Ben stayed at the river until evening.
+
+On Wednesday the weather was sunny. Gopal walked to the river to buy a book. At the river, Gopal met Asha, who was feeling calm. "Hello, Asha," said Gopal. "Do you want some book?" Asha said yes, and they shared it together. Then Gopal went home, and Asha stayed at the river until evening.
+
+On Saturday the weather was sunny. Chen walked to the park to buy tea. At the park, Chen met Dina, who was feeling happy. "Hello, Dina," said Chen. "Do you want some tea?" Dina said yes, and they shared it together. Then Chen went home, and Dina stayed at the park until evening.
+
+On Tuesday the weather was sunny. Farah walked to the school to buy rice. At the school, Farah met Ivan, who was feeling hungry. "Hello, Ivan," said Farah. "Do you want some rice?" Ivan said yes, and they shared it together. Then Farah went home, and Ivan stayed at the school until evening. Farah counted 5 birds on the way home, then 6.
+
+On Wednesday the weather was rainy. Eli walked to the school to buy flowers. At the school, Eli met Chen, who was feeling calm. "Hello, Chen," said Eli. "Do you want some flowers?" Chen said yes, and they shared it together. Then Eli went home, and Chen stayed at the school until evening.
+
+On Monday the weather was rainy. Hana walked to the park to buy a book. At the park, Hana met Chen, who was feeling hungry. "Hello, Chen," said Hana. "Do you want some book?" Chen said yes, and they shared it together. Then Hana went home, and Chen stayed at the park until evening.
+
+On Tuesday the weather was windy. Farah walked to the market to buy coffee. At the market, Farah met Gopal, who was feeling curious. "Hello, Gopal," said Farah. "Do you want some coffee?" Gopal said yes, and they shared it together. Then Farah went home, and Gopal stayed at the market until evening.
+
+On Wednesday the weather was warm. Ben walked to the park to buy apples. At the park, Ben met Chen, who was feeling hungry. "Hello, Chen," said Ben. "Do you want some apples?" Chen said yes, and they shared it together. Then Ben went home, and Chen stayed at the park until evening. Ben counted 2 birds on the way home, then 3.
+
+On Thursday the weather was cold. Gopal walked to the bakery to buy a book. At the bakery, Gopal met Asha, who was feeling curious. "Hello, Asha," said Gopal. "Do you want some book?" Asha said yes, and they shared it together. Then Gopal went home, and Asha stayed at the bakery until evening. Gopal counted 2 birds on the way home, then 3.
+
+On Friday the weather was cold. Ivan walked to the river to buy a book. At the river, Ivan met Eli, who was feeling busy. "Hello, Eli," said Ivan. "Do you want some book?" Eli said yes, and they shared it together. Then Ivan went home, and Eli stayed at the river until evening. Ivan counted 6 birds on the way home, then 7.
+
+On Sunday the weather was cloudy. Gopal walked to the market to buy apples. At the market, Gopal met Farah, who was feeling curious. "Hello, Farah," said Gopal. "Do you want some apples?" Farah said yes, and they shared it together. Then Gopal went home, and Farah stayed at the market until evening.
+
+On Monday the weather was rainy. Jade walked to the library to buy apples. At the library, Jade met Asha, who was feeling tired. "Hello, Asha," said Jade. "Do you want some apples?" Asha said yes, and they shared it together. Then Jade went home, and Asha stayed at the library until evening.
+
+On Saturday the weather was warm. Farah walked to the station to buy flowers. At the station, Farah met Ben, who was feeling tired. "Hello, Ben," said Farah. "Do you want some flowers?" Ben said yes, and they shared it together. Then Farah went home, and Ben stayed at the station until evening. Farah counted 3 birds on the way home, then 4.
+
+On Saturday the weather was warm. Farah walked to the station to buy a map. At the station, Farah met Gopal, who was feeling hungry. "Hello, Gopal," said Farah. "Do you want some map?" Gopal said yes, and they shared it together. Then Farah went home, and Gopal stayed at the station until evening.
+
+On Thursday the weather was cloudy. Hana walked to the market to buy tea. At the market, Hana met Ivan, who was feeling busy. "Hello, Ivan," said Hana. "Do you want some tea?" Ivan said yes, and they shared it together. Then Hana went home, and Ivan stayed at the market until evening.
+
+On Monday the weather was cloudy. Chen walked to the school to buy tea. At the school, Chen met Hana, who was feeling busy. "Hello, Hana," said Chen. "Do you want some tea?" Hana said yes, and they shared it together. Then Chen went home, and Hana stayed at the school until evening. Chen counted 4 birds on the way home, then 5.
+
+On Monday the weather was cold. Dina walked to the park to buy tea. At the park, Dina met Ivan, who was feeling curious. "Hello, Ivan," said Dina. "Do you want some tea?" Ivan said yes, and they shared it together. Then Dina went home, and Ivan stayed at the park until evening. Dina counted 3 birds on the way home, then 4.
+
+On Saturday the weather was cloudy. Dina walked to the library to buy a book. At the library, Dina met Eli, who was feeling calm. "Hello, Eli," said Dina. "Do you want some book?" Eli said yes, and they shared it together. Then Dina went home, and Eli stayed at the library until evening.
+
+On Tuesday the weather was cloudy. Dina walked to the market to buy coffee. At the market, Dina met Jade, who was feeling curious. "Hello, Jade," said Dina. "Do you want some coffee?" Jade said yes, and they shared it together. Then Dina went home, and Jade stayed at the market until evening.
+
+On Wednesday the weather was cloudy. Chen walked to the bakery to buy tea. At the bakery, Chen met Jade, who was feeling happy. "Hello, Jade," said Chen. "Do you want some tea?" Jade said yes, and they shared it together. Then Chen went home, and Jade stayed at the bakery until evening.
+
+On Sunday the weather was windy. Chen walked to the bakery to buy coffee. At the bakery, Chen met Jade, who was feeling tired. "Hello, Jade," said Chen. "Do you want some coffee?" Jade said yes, and they shared it together. Then Chen went home, and Jade stayed at the bakery until evening. Chen counted 6 birds on the way home, then 7.
+
+On Monday the weather was sunny. Asha walked to the station to buy tea. At the station, Asha met Farah, who was feeling curious. "Hello, Farah," said Asha. "Do you want some tea?" Farah said yes, and they shared it together. Then Asha went home, and Farah stayed at the station until evening. Asha counted 3 birds on the way home, then 4.
+
+On Wednesday the weather was windy. Eli walked to the market to buy a book. At the market, Eli met Hana, who was feeling calm. "Hello, Hana," said Eli. "Do you want some book?" Hana said yes, and they shared it together. Then Eli went home, and Hana stayed at the market until evening.
+
+On Monday the weather was sunny. Eli walked to the bakery to buy apples. At the bakery, Eli met Chen, who was feeling calm. "Hello, Chen," said Eli. "Do you want some apples?" Chen said yes, and they shared it together. Then Eli went home, and Chen stayed at the bakery until evening.
+
+On Saturday the weather was warm. Hana walked to the river to buy a map. At the river, Hana met Ben, who was feeling curious. "Hello, Ben," said Hana. "Do you want some map?" Ben said yes, and they shared it together. Then Hana went home, and Ben stayed at the river until evening. Hana counted 9 birds on the way home, then 10.
+
+On Monday the weather was rainy. Gopal walked to the library to buy a map. At the library, Gopal met Hana, who was feeling happy. "Hello, Hana," said Gopal. "Do you want some map?" Hana said yes, and they shared it together. Then Gopal went home, and Hana stayed at the library until evening.
+
+On Monday the weather was cold. Jade walked to the river to buy tea. At the river, Jade met Eli, who was feeling hungry. "Hello, Eli," said Jade. "Do you want some tea?" Eli said yes, and they shared it together. Then Jade went home, and Eli stayed at the river until evening. Jade counted 8 birds on the way home, then 9.
+
+On Saturday the weather was warm. Chen walked to the park to buy a book. At the park, Chen met Eli, who was feeling hungry. "Hello, Eli," said Chen. "Do you want some book?" Eli said yes, and they shared it together. Then Chen went home, and Eli stayed at the park until evening. Chen counted 6 birds on the way home, then 7.
+
+On Saturday the weather was rainy. Jade walked to the station to buy a book. At the station, Jade met Farah, who was feeling curious. "Hello, Farah," said Jade. "Do you want some book?" Farah said yes, and they shared it together. Then Jade went home, and Farah stayed at the station until evening. Jade counted 4 birds on the way home, then 5.
+
+On Tuesday the weather was sunny. Ivan walked to the school to buy rice. At the school, Ivan met Farah, who was feeling happy. "Hello, Farah," said Ivan. "Do you want some rice?" Farah said yes, and they shared it together. Then Ivan went home, and Farah stayed at the school until evening. Ivan counted 8 birds on the way home, then 9.
+
+On Thursday the weather was cloudy. Asha walked to the station to buy flowers. At the station, Asha met Dina, who was feeling tired. "Hello, Dina," said Asha. "Do you want some flowers?" Dina said yes, and they shared it together. Then Asha went home, and Dina stayed at the station until evening.
+
+On Tuesday the weather was cold. Jade walked to the library to buy tea. At the library, Jade met Ben, who was feeling calm. "Hello, Ben," said Jade. "Do you want some tea?" Ben said yes, and they shared it together. Then Jade went home, and Ben stayed at the library until evening.
+
+On Thursday the weather was cold. Gopal walked to the market to buy coffee. At the market, Gopal met Ben, who was feeling tired. "Hello, Ben," said Gopal. "Do you want some coffee?" Ben said yes, and they shared it together. Then Gopal went home, and Ben stayed at the market until evening.
+
+On Tuesday the weather was rainy. Asha walked to the school to buy flowers. At the school, Asha met Jade, who was feeling happy. "Hello, Jade," said Asha. "Do you want some flowers?" Jade said yes, and they shared it together. Then Asha went home, and Jade stayed at the school until evening.
+
+On Thursday the weather was sunny. Ivan walked to the park to buy apples. At the park, Ivan met Gopal, who was feeling hungry. "Hello, Gopal," said Ivan. "Do you want some apples?" Gopal said yes, and they shared it together. Then Ivan went home, and Gopal stayed at the park until evening.
+
+On Monday the weather was windy. Chen walked to the station to buy rice. At the station, Chen met Jade, who was feeling busy. "Hello, Jade," said Chen. "Do you want some rice?" Jade said yes, and they shared it together. Then Chen went home, and Jade stayed at the station until evening.
+
+On Friday the weather was rainy. Jade walked to the station to buy apples. At the station, Jade met Dina, who was feeling busy. "Hello, Dina," said Jade. "Do you want some apples?" Dina said yes, and they shared it together. Then Jade went home, and Dina stayed at the station until evening. Jade counted 4 birds on the way home, then 5.
+
+On Saturday the weather was cloudy. Gopal walked to the school to buy bread. At the school, Gopal met Ben, who was feeling curious. "Hello, Ben," said Gopal. "Do you want some bread?" Ben said yes, and they shared it together. Then Gopal went home, and Ben stayed at the school until evening.
+
+On Saturday the weather was cloudy. Eli walked to the park to buy coffee. At the park, Eli met Gopal, who was feeling tired. "Hello, Gopal," said Eli. "Do you want some coffee?" Gopal said yes, and they shared it together. Then Eli went home, and Gopal stayed at the park until evening. Eli counted 7 birds on the way home, then 8.
+
+On Tuesday the weather was cloudy. Ivan walked to the school to buy tea. At the school, Ivan met Asha, who was feeling hungry. "Hello, Asha," said Ivan. "Do you want some tea?" Asha said yes, and they shared it together. Then Ivan went home, and Asha stayed at the school until evening. Ivan counted 3 birds on the way home, then 4.
+
+On Wednesday the weather was warm. Chen walked to the bakery to buy flowers. At the bakery, Chen met Farah, who was feeling tired. "Hello, Farah," said Chen. "Do you want some flowers?" Farah said yes, and they shared it together. Then Chen went home, and Farah stayed at the bakery until evening.
+
+On Tuesday the weather was cold. Gopal walked to the market to buy tea. At the market, Gopal met Eli, who was feeling busy. "Hello, Eli," said Gopal. "Do you want some tea?" Eli said yes, and they shared it together. Then Gopal went home, and Eli stayed at the market until evening.
+
+On Tuesday the weather was warm. Dina walked to the river to buy apples. At the river, Dina met Eli, who was feeling hungry. "Hello, Eli," said Dina. "Do you want some apples?" Eli said yes, and they shared it together. Then Dina went home, and Eli stayed at the river until evening. Dina counted 9 birds on the way home, then 10.
+
+On Friday the weather was warm. Dina walked to the station to buy tea. At the station, Dina met Ivan, who was feeling hungry. "Hello, Ivan," said Dina. "Do you want some tea?" Ivan said yes, and they shared it together. Then Dina went home, and Ivan stayed at the station until evening. Dina counted 3 birds on the way home, then 4.
+
+On Tuesday the weather was warm. Gopal walked to the school to buy coffee. At the school, Gopal met Ben, who was feeling busy. "Hello, Ben," said Gopal. "Do you want some coffee?" Ben said yes, and they shared it together. Then Gopal went home, and Ben stayed at the school until evening.
+
+On Sunday the weather was cloudy. Ben walked to the market to buy coffee. At the market, Ben met Ivan, who was feeling calm. "Hello, Ivan," said Ben. "Do you want some coffee?" Ivan said yes, and they shared it together. Then Ben went home, and Ivan stayed at the market until evening.
+
+On Tuesday the weather was rainy. Dina walked to the school to buy apples. At the school, Dina met Hana, who was feeling busy. "Hello, Hana," said Dina. "Do you want some apples?" Hana said yes, and they shared it together. Then Dina went home, and Hana stayed at the school until evening. Dina counted 5 birds on the way home, then 6.
+
+On Saturday the weather was warm. Asha walked to the market to buy bread. At the market, Asha met Farah, who was feeling tired. "Hello, Farah," said Asha. "Do you want some bread?" Farah said yes, and they shared it together. Then Asha went home, and Farah stayed at the market until evening. Asha counted 3 birds on the way home, then 4.
+
+On Friday the weather was sunny. Chen walked to the market to buy tea. At the market, Chen met Gopal, who was feeling hungry. "Hello, Gopal," said Chen. "Do you want some tea?" Gopal said yes, and they shared it together. Then Chen went home, and Gopal stayed at the market until evening.
+
+On Sunday the weather was cloudy. Chen walked to the river to buy a map. At the river, Chen met Farah, who was feeling hungry. "Hello, Farah," said Chen. "Do you want some map?" Farah said yes, and they shared it together. Then Chen went home, and Farah stayed at the river until evening. Chen counted 6 birds on the way home, then 7.
+
+On Saturday the weather was windy. Ben walked to the park to buy a map. At the park, Ben met Dina, who was feeling happy. "Hello, Dina," said Ben. "Do you want some map?" Dina said yes, and they shared it together. Then Ben went home, and Dina stayed at the park until evening.
+
+On Sunday the weather was warm. Farah walked to the park to buy a map. At the park, Farah met Ben, who was feeling happy. "Hello, Ben," said Farah. "Do you want some map?" Ben said yes, and they shared it together. Then Farah went home, and Ben stayed at the park until evening. Farah counted 5 birds on the way home, then 6.
