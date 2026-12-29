@@ -65,6 +65,8 @@ docker run --rm -p 8000:8000 claims-assistant:dev
 
 ## AWS pilot (not deployed yet)
 
+Step-by-step launch, including account security and Bedrock access: [LAUNCH.md](LAUNCH.md).
+
 The pilot model is Qwen3 Next 80B A3B on Bedrock (`qwen.qwen3-next-80b-a3b`,
 Apache 2.0, set in `infra/cdk.json`; enable it in the Bedrock console first).
 Gemma 4 31B is a later comparison: it needs a chat-completions client for the
