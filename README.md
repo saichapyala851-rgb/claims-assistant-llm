@@ -65,14 +65,19 @@ docker run --rm -p 8000:8000 claims-assistant:dev
 
 ## AWS pilot (not deployed yet)
 
+The pilot model is Qwen3 Next 80B A3B on Bedrock (`qwen.qwen3-next-80b-a3b`,
+Apache 2.0, set in `infra/cdk.json`; enable it in the Bedrock console first).
+Gemma 4 31B is a later comparison: it needs a chat-completions client for the
+`bedrock-mantle` endpoint because it doesn't support Converse.
+
 The pilot runs the API on ECS Fargate and the model on Amazon Bedrock, for
 roughly $60 to $70 a month plus Bedrock's per-request charge.
 
 ```bash
 cd infra && pip install -r requirements.txt
-npx cdk synth -c allowedCidr=203.0.113.0/24 -c bedrockModelId=<model id>
+npx cdk synth -c allowedCidr=203.0.113.0/24
 # Deploy only after the budget and the account are agreed:
-npx cdk deploy -c allowedCidr=<office or VPN range> -c bedrockModelId=<model id> \
+npx cdk deploy -c allowedCidr=<office or VPN range> \
   -c certificateArn=<ACM cert> -c budgetEmail=<you>
 aws s3 cp docs/ s3://<DocsBucket>/docs/ --recursive   # the client's documents, never git
 ```

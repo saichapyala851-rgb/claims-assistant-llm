@@ -77,3 +77,21 @@ def test_https_and_budget_when_configured():
     t = synth(certificateArn="arn:aws:acm:us-east-1:111111111111:certificate/abc", budgetEmail="ops@example.com")
     t.has_resource_properties("AWS::ElasticLoadBalancingV2::Listener", {"Protocol": "HTTPS", "Port": 443})
     t.resource_count_is("AWS::Budgets::Budget", 1)
+
+
+def test_default_pilot_model_is_qwen3_next():
+    import json
+
+    ctx = json.loads((Path(__file__).resolve().parents[1] / "cdk.json").read_text())["context"]
+    assert ctx["bedrockModelId"] == "qwen.qwen3-next-80b-a3b"
+    t = synth(bedrockModelId=ctx["bedrockModelId"])
+    t.has_resource_properties(
+        "AWS::IAM::Policy",
+        {
+            "PolicyDocument": {
+                "Statement": Match.array_with(
+                    [Match.object_like({"Resource": "arn:aws:bedrock:*::foundation-model/qwen.qwen3-next-80b-a3b"})]
+                )
+            }
+        },
+    )
