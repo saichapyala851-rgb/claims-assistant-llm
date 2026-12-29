@@ -7,16 +7,17 @@
 If MODEL_S3_URI is set (for example s3://my-bucket/checkpoints/run-1/step-5000),
 the checkpoint folder is downloaded to MODEL_DIR at startup, so a new model
 ships without rebuilding the image.
+
+/v1/ask answers with the generator chosen by LLM_PROVIDER (none, bedrock,
+openai). The pilot uses bedrock with BEDROCK_MODEL_ID set.
 """
 
 from __future__ import annotations
 
-import json
 import logging
 import os
 import sys
 import time
-import urllib.request
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -27,30 +28,20 @@ from pydantic import BaseModel, Field
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from ownllm.checkpoint import load_checkpoint  # noqa: E402
+from ownllm.generators import from_env as generator_from_env  # noqa: E402
 from ownllm.rag import Retriever, answer, redact_pii  # noqa: E402
 
 MODEL_DIR = os.environ.get("MODEL_DIR", "checkpoints/tiny")
 MODEL_S3_URI = os.environ.get("MODEL_S3_URI")
 DOCS_DIR = os.environ.get("DOCS_DIR", "docs/sample")
-# OpenAI-compatible completions endpoint of the Track A model, for example a
-# vLLM server in a private subnet. Unset = answers quote the best passage.
-LLM_ENDPOINT = os.environ.get("LLM_ENDPOINT")
-LLM_MODEL = os.environ.get("LLM_MODEL", "")
+# In AWS the documents come from the private bucket, never from the image or git.
+DOCS_S3_URI = os.environ.get("DOCS_S3_URI")
 MAX_NEW_TOKENS_LIMIT = int(os.environ.get("MAX_NEW_TOKENS_LIMIT", "256"))
 
 log = logging.getLogger("own-llm")
 logging.basicConfig(level=logging.INFO)
 
 state: dict = {}
-
-
-def remote_generate(prompt: str) -> str:
-    body = json.dumps({"model": LLM_MODEL, "prompt": prompt, "max_tokens": 300, "temperature": 0.0}).encode()
-    req = urllib.request.Request(
-        f"{LLM_ENDPOINT.rstrip('/')}/v1/completions", data=body, headers={"content-type": "application/json"}
-    )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read())["choices"][0]["text"].strip()
 
 
 def download_from_s3(uri: str, dest: str) -> None:
@@ -63,6 +54,18 @@ def download_from_s3(uri: str, dest: str) -> None:
         s3.download_file(bucket, f"{prefix.rstrip('/')}/{name}", str(Path(dest) / name))
 
 
+def download_docs_from_s3(uri: str, dest: str) -> None:
+    import boto3
+
+    bucket, _, prefix = uri.removeprefix("s3://").partition("/")
+    s3 = boto3.client("s3")
+    Path(dest).mkdir(parents=True, exist_ok=True)
+    for page in s3.get_paginator("list_objects_v2").paginate(Bucket=bucket, Prefix=prefix):
+        for obj in page.get("Contents", []):
+            if obj["Key"].endswith(".md"):
+                s3.download_file(bucket, obj["Key"], str(Path(dest) / Path(obj["Key"]).name))
+
+
 def load_model() -> None:
     if MODEL_S3_URI:
         download_from_s3(MODEL_S3_URI, MODEL_DIR)
@@ -73,8 +76,12 @@ def load_model() -> None:
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    if DOCS_S3_URI:
+        download_docs_from_s3(DOCS_S3_URI, DOCS_DIR)
     if Path(DOCS_DIR).is_dir():
         state["retriever"] = Retriever.from_folder(DOCS_DIR)
+    # LLM_PROVIDER=none (default) | bedrock | openai; see ownllm/generators.py
+    state["generator"] = generator_from_env()
     try:
         load_model()
     except FileNotFoundError as exc:
@@ -126,7 +133,7 @@ def ask(req: AskRequest):
     retriever = state.get("retriever")
     if retriever is None:
         raise HTTPException(status_code=503, detail="no documents indexed")
-    generator = remote_generate if LLM_ENDPOINT else None
+    generator = state.get("generator")
     result = answer(req.question, retriever, generator=generator)
     # Only the redacted question goes to the log.
     log.info("ask q=%r refused=%s sources=%s", redact_pii(req.question), result["refused"],

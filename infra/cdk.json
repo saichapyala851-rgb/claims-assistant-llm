@@ -1,0 +1,12 @@
+{
+  "app": "python3 app.py",
+  "context": {
+    "allowedCidr": "",
+    "bedrockModelId": "",
+    "certificateArn": "",
+    "budgetEmail": "",
+    "monthlyBudgetUsd": 100,
+    "natGateway": false,
+    "desiredCount": 1
+  }
+}

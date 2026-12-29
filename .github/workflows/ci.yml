@@ -34,6 +34,18 @@ jobs:
       - name: Retrieval, refusal and PII eval gate
         run: python evals/run_rag_evals.py
 
+  infra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Synthesize and check the CDK stack (no AWS credentials used)
+        run: |
+          pip install -r infra/requirements.txt
+          cd infra && python -m pytest -q tests
+
   image:
     needs: test
     runs-on: ubuntu-latest

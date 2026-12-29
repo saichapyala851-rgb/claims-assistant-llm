@@ -5,3 +5,6 @@ results/
 checkpoints/*
 !checkpoints/tiny/
 data/shards/
+cdk.out/
+infra/cdk.out/
+.pytest_cache/
